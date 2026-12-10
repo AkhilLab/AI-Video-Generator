@@ -1,0 +1,7 @@
+node_modules/
+models/
+output/
+work/
+__pycache__/
+*.pyc
+.env

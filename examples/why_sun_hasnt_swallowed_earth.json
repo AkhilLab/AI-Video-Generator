@@ -1,0 +1,25 @@
+{
+  "topic": "Why hasn't the Sun swallowed the Earth yet?",
+  "title": "Why The Sun Hasn't Swallowed Earth (Yet) #shorts",
+  "description": "The Sun pulls on Earth every second. So why are we still here? And what happens in 5 billion years? Comment your bet: swallowed or survives?\n\n#shorts #space #sun #earth #science",
+  "voice_style": "energetic, curious American narrator",
+  "shots": [
+    {"text": "The Sun is pulling on Earth right now, hard enough to swallow us whole.", "set": "hook", "cam": "push", "mood": "tense"},
+    {"text": "So why hasn't it happened yet?", "set": "question", "params": {"anim": "point"}, "cam": "punch", "mood": "tense"},
+    {"text": "Reason one: Earth is falling toward the Sun, every single second.", "set": "orbit", "params": {"label": "FALLING!"}, "cam": "none", "mood": "wonder"},
+    {"text": "But we're also moving sideways at sixty-seven thousand miles an hour.", "set": "sideways", "cam": "drift", "mood": "wonder"},
+    {"text": "So we keep missing it, like the longest fall ever.", "set": "longfall", "params": {"anim": "awe"}, "cam": "drift", "mood": "wonder"},
+    {"text": "Reason two: the Sun is fighting itself.", "set": "fight", "params": {"emphasis": "both"}, "cam": "punch", "mood": "epic"},
+    {"text": "Gravity tries to crush it, while nuclear fire pushes outward.", "set": "fight", "params": {"emphasis": "both"}, "cam": "shake", "mood": "epic"},
+    {"text": "Every second, it burns six hundred million tons of hydrogen.", "set": "fuel", "cam": "drift", "mood": "epic"},
+    {"text": "But here's the scary part.", "set": "suspense", "cam": "none", "mood": "dark"},
+    {"text": "In about five billion years, the fuel runs out.", "set": "clock", "cam": "push", "mood": "dark"},
+    {"text": "The Sun swells into a red giant, hundreds of times wider.", "set": "redgiant", "cam": "shake", "mood": "dark"},
+    {"text": "And long before that, in about a billion years, our oceans boil away.", "set": "boil", "cam": "push", "mood": "dark"},
+    {"text": "Earth's orbit may stretch outward, but drag could still pull us in.", "set": "stretch", "cam": "drift", "mood": "tense"},
+    {"text": "So, will Earth really get swallowed?", "set": "shrug", "cam": "drift", "mood": "wonder"},
+    {"text": "Honestly? Scientists still aren't sure.", "set": "shrug", "params": {"text": "NOBODY KNOWS"}, "cam": "punch", "mood": "wonder"},
+    {"text": "Comment your bet: swallowed, or survives?", "set": "cta", "cam": "push", "mood": "upbeat"},
+    {"text": "And follow, so you don't miss what happens next.", "set": "outro", "cam": "pull", "mood": "upbeat"}
+  ]
+}

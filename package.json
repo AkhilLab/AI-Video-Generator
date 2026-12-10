@@ -1,0 +1,9 @@
+{
+  "name": "ai-video-generator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Free 3D explainer Shorts pipeline: Three.js renderer + local TTS + FFmpeg",
+  "scripts": { "render": "node render/render.js" },
+  "dependencies": { "three": "0.170.0", "playwright": "^1.49.0" }
+}

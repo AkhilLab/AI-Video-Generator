@@ -1,0 +1,65 @@
+name: Make video
+
+# Run from the Actions tab: enter a topic (needs the ANTHROPIC_API_KEY secret)
+# or leave it empty to render the bundled example script. Public repos get free Actions minutes.
+on:
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "Video topic (leave empty to render the example script)"
+        required: false
+        default: ""
+      tts:
+        description: "Voice engine"
+        required: false
+        default: "auto"
+        type: choice
+        options: [auto, edge, kokoro]
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: System packages
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          npm install
+          npx playwright install --with-deps chromium
+
+      - name: Generate video
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TOPIC: ${{ inputs.topic }}
+          TTS: ${{ inputs.tts }}
+        run: |
+          if [ -n "$TOPIC" ]; then
+            python make.py --topic "$TOPIC" --tts "$TTS"
+          else
+            python make.py --script examples/why_sun_hasnt_swallowed_earth.json --tts "$TTS"
+          fi
+
+      - name: Upload video
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: video
+          path: |
+            output/*.mp4
+            output/*.report.json
