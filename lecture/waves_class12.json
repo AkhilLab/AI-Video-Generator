@@ -1,0 +1,1369 @@
+{
+ "title": "EM Waves and Wave Optics - CBSE Class 12",
+ "chip": "CBSE CLASS 12",
+ "lang": "hi",
+ "segments": [
+  {
+   "id": "intro",
+   "scene": "title",
+   "params": {
+    "title": "Electromagnetic Waves<br>+ Wave Optics",
+    "subtitle": "CBSE Class 12 Physics · Complete Board Lecture"
+   },
+   "lines": [
+    {
+     "say": "नमस्ते बच्चों! आज के इस लेक्चर में हम बारहवीं कक्षा के दो बहुत ज़रूरी चैप्टर पढ़ेंगे — इलेक्ट्रोमैग्नेटिक वेव्स और वेव ऑप्टिक्स।"
+    },
+    {
+     "say": "यह पूरा लेक्चर सीबीएसई बोर्ड परीक्षा को ध्यान में रखकर बनाया गया है, इसलिए हर टॉपिक, हर फ़ॉर्मूला और हर ज़रूरी डायग्राम हम यहीं सीखेंगे।"
+    }
+   ],
+   "chip": "CBSE CLASS 12",
+   "teacher": "wave"
+  },
+  {
+   "id": "roadmap",
+   "scene": "text",
+   "params": {
+    "heading": "Today's roadmap",
+    "fs": 27,
+    "items": [
+     "Ch 8 · Displacement current",
+     "Ch 8 · EM waves: nature, equations, energy",
+     "Ch 8 · Electromagnetic spectrum and uses",
+     "Ch 10 · Wavefront and Huygens' principle",
+     "Ch 10 · Reflection and refraction by Huygens",
+     "Ch 10 · Interference and Young's double slit",
+     "Ch 10 · Diffraction at a single slit",
+     "Numericals and board exam tips"
+    ]
+   },
+   "lines": [
+    {
+     "say": "सबसे पहले देख लेते हैं कि आज हम क्या-क्या सीखने वाले हैं।",
+     "show": 1
+    },
+    {
+     "say": "पहले इलेक्ट्रोमैग्नेटिक वेव्स वाले चैप्टर से शुरू करेंगे — डिस्प्लेसमेंट करंट, ईएम वेव्स की प्रकृति, उनके समीकरण और ऊर्जा।",
+     "show": 3
+    },
+    {
+     "say": "फिर ईएम स्पेक्ट्रम और उसके उपयोग, जो बोर्ड में हर साल पूछे जाते हैं।",
+     "show": 3
+    },
+    {
+     "say": "उसके बाद वेव ऑप्टिक्स — हाइगेन्स का सिद्धांत, उससे परावर्तन और अपवर्तन के नियमों का प्रमाण, फिर व्यतिकरण और यंग का द्विस्लिट प्रयोग।",
+     "show": 6
+    },
+    {
+     "say": "आख़िर में विवर्तन, यानी डिफ्रैक्शन, और फिर कुछ न्यूमेरिकल और बोर्ड परीक्षा के लिए टिप्स।",
+     "show": 8
+    }
+   ],
+   "chip": "OVERVIEW"
+  },
+  {
+   "id": "dc_why",
+   "scene": "diagram",
+   "params": {
+    "heading": "Why do we need displacement current?",
+    "name": "capacitor",
+    "captions": [
+     "A charging capacitor: current in the wires, none in the gap",
+     "Surface S1 (wire crosses it): current I is enclosed",
+     "Surface S2 (through the gap): no current crosses",
+     "Changing E between the plates acts like a current"
+    ]
+   },
+   "lines": [
+    {
+     "say": "सबसे पहले एक कैपेसिटर को चार्ज होते हुए देखते हैं। तारों में करंट बह रहा है और प्लेटों पर चार्ज जमा हो रहा है।",
+     "show": 1
+    },
+    {
+     "say": "लेकिन दोनों प्लेटों के बीच की खाली जगह में कोई चार्ज नहीं बहता, यानी वहाँ कंडक्शन करंट ज़ीरो है।",
+     "show": 1
+    },
+    {
+     "say": "अब तार के चारों ओर एक एम्पीयर लूप लेते हैं और उस पर एक सतह S1 बनाते हैं, जिसे तार काटता है। एम्पीयर के नियम के अनुसार चुंबकीय क्षेत्र का लाइन इंटीग्रल म्यू नॉट गुणा I के बराबर होगा।",
+     "show": 2
+    },
+    {
+     "say": "अब उसी लूप पर एक दूसरी सतह S2 लेते हैं, जो फूलकर दोनों प्लेटों के बीच से निकलती है। इस सतह से कोई करंट नहीं गुज़रता, तो एम्पीयर का नियम कहता है कि इंटीग्रल ज़ीरो होना चाहिए।",
+     "show": 3
+    },
+    {
+     "say": "एक ही लूप के लिए दो अलग-अलग जवाब! यह तो साफ़ विरोधाभास है।",
+     "show": 3
+    },
+    {
+     "say": "मैक्सवेल ने इसे ठीक किया। उन्होंने कहा कि प्लेटों के बीच बदलता हुआ इलेक्ट्रिक फ़ील्ड भी करंट की तरह ही चुंबकीय क्षेत्र पैदा करता है। इसे डिस्प्लेसमेंट करंट कहते हैं।",
+     "show": 4
+    }
+   ],
+   "chip": "CH 8 · EM WAVES",
+   "hold": 5
+  },
+  {
+   "id": "dc_formula",
+   "scene": "text",
+   "params": {
+    "heading": "Displacement current",
+    "items": [
+     "=I_d=\\varepsilon_0\\,\\frac{d\\Phi_E}{dt}",
+     "=\\oint \\vec B\\cdot d\\vec l=\\mu_0\\,(I_c+I_d)",
+     ">Ampere–Maxwell law: total current $I = I_c + I_d$",
+     "-In the gap of a capacitor $I_c = 0$, so $I_d$ = the current $I_c$ in the wires",
+     "-For plates of area $A$: $\\Phi_E = EA$, so $I_d = \\varepsilon_0 A \\dfrac{dE}{dt}$"
+    ]
+   },
+   "lines": [
+    {
+     "say": "डिस्प्लेसमेंट करंट का सूत्र है: I d बराबर एप्सिलॉन नॉट गुणा डी फाई ई बाई डी टी। यानी इलेक्ट्रिक फ्लक्स के बदलने की दर।",
+     "show": 1
+    },
+    {
+     "say": "अब एम्पीयर का नियम बदलकर एम्पीयर–मैक्सवेल नियम बन जाता है, जिसमें कंडक्शन करंट और डिस्प्लेसमेंट करंट दोनों जुड़ते हैं।",
+     "show": 3
+    },
+    {
+     "say": "कैपेसिटर की प्लेटों के बीच कंडक्शन करंट ज़ीरो है, इसलिए वहाँ डिस्प्लेसमेंट करंट बिल्कुल उतना ही है जितना तारों में कंडक्शन करंट। इस तरह करंट हमेशा निरंतर बना रहता है।",
+     "show": 4
+    },
+    {
+     "say": "समानांतर प्लेट कैपेसिटर के लिए फ्लक्स E गुणा A है, तो I d बराबर एप्सिलॉन नॉट A गुणा डी E बाई डी टी। यह फ़ॉर्मूला न्यूमेरिकल में सीधा काम आता है।",
+     "show": 5
+    }
+   ],
+   "chip": "CH 8 · EM WAVES"
+  },
+  {
+   "id": "dc_num",
+   "scene": "text",
+   "params": {
+    "heading": "Numerical: displacement current",
+    "fs": 26,
+    "items": [
+     "?Q. Plates of a capacitor have area $A = 100\\ \\mathrm{cm^2}$. The electric field between them changes at $10^{12}\\ \\mathrm{V\\,m^{-1}s^{-1}}$. Find $I_d$.",
+     "=I_d=\\varepsilon_0 A\\,\\frac{dE}{dt}",
+     "=I_d=(8.85\\times10^{-12})(10^{-2})(10^{12})",
+     "#$I_d \\approx 8.85\\times10^{-2}\\ \\mathrm{A}\\approx 0.09\\ \\mathrm{A}$"
+    ]
+   },
+   "lines": [
+    {
+     "say": "एक न्यूमेरिकल देखते हैं। कैपेसिटर की प्लेटों का क्षेत्रफल सौ वर्ग सेंटीमीटर है और बीच का इलेक्ट्रिक फ़ील्ड दस की घात बारह वोल्ट प्रति मीटर प्रति सेकंड की दर से बदल रहा है। डिस्प्लेसमेंट करंट निकालिए।",
+     "show": 1
+    },
+    {
+     "say": "सूत्र है I d बराबर एप्सिलॉन नॉट A गुणा डी E बाई डी टी।",
+     "show": 2
+    },
+    {
+     "say": "क्षेत्रफल को मीटर में बदलना न भूलें। सौ वर्ग सेंटीमीटर यानी दस की घात ऋण दो वर्ग मीटर। मान रखने पर...",
+     "show": 3
+    },
+    {
+     "say": "उत्तर आता है लगभग शून्य दशमलव शून्य आठ पाँच ए एम्पीयर, यानी करीब नौ सौ मिलीएम्पीयर का दसवाँ हिस्सा। यही बोर्ड का तरीका है: सूत्र, यूनिट बदलना, फिर मान रखना।",
+     "show": 4
+    }
+   ],
+   "chip": "CH 8 · EM WAVES"
+  },
+  {
+   "id": "em_origin",
+   "scene": "diagram",
+   "params": {
+    "heading": "What is an electromagnetic wave?",
+    "name": "emwave",
+    "captions": [
+     "Oscillating E and B travel together through space",
+     "E: the electric field oscillates (here, vertically)",
+     "B: the magnetic field oscillates perpendicular to E",
+     "E, B and the direction of travel are mutually perpendicular"
+    ]
+   },
+   "lines": [
+    {
+     "say": "अब आते हैं इलेक्ट्रोमैग्नेटिक वेव पर। मैक्सवेल ने बताया कि जब कोई आवेश त्वरित गति करता है, तो वह दोलन करते हुए इलेक्ट्रिक और मैग्नेटिक फ़ील्ड पैदा करता है।",
+     "show": 1
+    },
+    {
+     "say": "बदलता हुआ इलेक्ट्रिक फ़ील्ड, चुंबकीय फ़ील्ड पैदा करता है, और बदलता हुआ चुंबकीय फ़ील्ड, इलेक्ट्रिक फ़ील्ड पैदा करता है। दोनों एक-दूसरे को चलाते हुए आगे बढ़ते जाते हैं। यही इलेक्ट्रोमैग्नेटिक वेव है।",
+     "show": 1
+    },
+    {
+     "say": "तस्वीर में नीला इलेक्ट्रिक फ़ील्ड है, जो ऊपर-नीचे दोलन कर रहा है।",
+     "show": 2
+    },
+    {
+     "say": "और नारंगी मैग्नेटिक फ़ील्ड है, जो उसके लंबवत दोलन करता है।",
+     "show": 3
+    },
+    {
+     "say": "दोनों फ़ील्ड एक-दूसरे के लंबवत हैं, और दोनों वेव के चलने की दिशा के भी लंबवत हैं। इसीलिए ईएम वेव एक अनुप्रस्थ यानी ट्रांसवर्स वेव है। बाद में हर्ट्ज़ ने प्रयोग से इन्हें पैदा करके दिखाया।",
+     "show": 4
+    }
+   ],
+   "chip": "CH 8 · EM WAVES",
+   "hold": 5
+  },
+  {
+   "id": "em_props",
+   "scene": "text",
+   "params": {
+    "heading": "Properties of EM waves",
+    "fs": 27,
+    "items": [
+     "Transverse waves: $\\vec E \\perp \\vec B \\perp$ direction of travel",
+     "No medium needed: they travel through vacuum",
+     "Speed in vacuum: $c = 3\\times10^{8}$ m/s",
+     "E and B are in the same phase, and $E_0/B_0 = c$",
+     "Frequency is the same as that of the source",
+     "They carry energy and momentum",
+     "Not deflected by electric or magnetic fields (no charge)"
+    ]
+   },
+   "lines": [
+    {
+     "say": "अब ईएम वेव के गुण याद कर लेते हैं, जो बोर्ड में अक्सर पूछे जाते हैं।",
+     "show": 0
+    },
+    {
+     "say": "पहला, ये ट्रांसवर्स वेव हैं। इलेक्ट्रिक फ़ील्ड, मैग्नेटिक फ़ील्ड और वेव के चलने की दिशा, तीनों एक-दूसरे के लंबवत होते हैं।",
+     "show": 1
+    },
+    {
+     "say": "दूसरा, इन्हें चलने के लिए किसी माध्यम की ज़रूरत नहीं है। सूरज की रोशनी निर्वात से होकर हम तक आती है।",
+     "show": 2
+    },
+    {
+     "say": "तीसरा, निर्वात में इनकी चाल तीन गुणा दस की घात आठ मीटर प्रति सेकंड होती है।",
+     "show": 3
+    },
+    {
+     "say": "चौथा, E और B एक ही फेज़ में होते हैं, यानी दोनों एक साथ अधिकतम और एक साथ शून्य होते हैं, और E नॉट बाई B नॉट बराबर c होता है।",
+     "show": 4
+    },
+    {
+     "say": "पाँचवाँ, वेव की फ्रीक्वेंसी वही रहती है जो स्रोत की होती है। माध्यम बदलने पर चाल और वेवलेंथ बदलती हैं, फ्रीक्वेंसी नहीं।",
+     "show": 5
+    },
+    {
+     "say": "छठा, ये ऊर्जा और संवेग दोनों ले जाती हैं। और सातवाँ, ये आवेशरहित होती हैं, इसलिए इलेक्ट्रिक या मैग्नेटिक फ़ील्ड में मुड़ती नहीं हैं।",
+     "show": 7
+    }
+   ],
+   "chip": "CH 8 · EM WAVES"
+  },
+  {
+   "id": "em_eq",
+   "scene": "text",
+   "params": {
+    "heading": "EM wave: equations",
+    "fs": 27,
+    "items": [
+     "=E_y=E_0\\sin(kx-\\omega t)\\qquad B_z=B_0\\sin(kx-\\omega t)",
+     "=c=\\frac{E_0}{B_0}=\\frac{\\omega}{k}=f\\lambda",
+     "=c=\\frac{1}{\\sqrt{\\mu_0\\varepsilon_0}}=3\\times10^{8}\\ \\mathrm{m/s}",
+     "=v=\\frac{1}{\\sqrt{\\mu\\varepsilon}}=\\frac{c}{n}\\qquad n=\\sqrt{\\mu_r\\varepsilon_r}",
+     ">Here $k = 2\\pi/\\lambda$ and $\\omega = 2\\pi f$"
+    ]
+   },
+   "lines": [
+    {
+     "say": "अगर वेव x दिशा में चल रही है, और E y दिशा में है, तो B ज़ेड दिशा में होगा। दोनों के समीकरण साइन फ़ंक्शन में लिखे जाते हैं।",
+     "show": 1
+    },
+    {
+     "say": "यहाँ k बराबर दो पाई बाई लैम्डा है और ओमेगा बराबर दो पाई f है। इन्हीं से c बराबर E नॉट बाई B नॉट, और c बराबर f गुणा लैम्डा मिलता है।",
+     "show": 2
+    },
+    {
+     "say": "मैक्सवेल ने यह भी दिखाया कि c बराबर एक बटा रूट म्यू नॉट एप्सिलॉन नॉट होता है। इसमें मान रखने पर तीन गुणा दस की घात आठ मीटर प्रति सेकंड आता है, जो प्रकाश की चाल है। इसी से पता चला कि प्रकाश स्वयं एक ईएम वेव है।",
+     "show": 3
+    },
+    {
+     "say": "किसी माध्यम में चाल एक बटा रूट म्यू एप्सिलॉन होती है, जो c बाई n के बराबर है, जहाँ n माध्यम का अपवर्तनांक है।",
+     "show": 4
+    },
+    {
+     "say": "हमेशा याद रखें कि k और ओमेगा के सूत्र बोर्ड में सीधे पूछे जाते हैं।",
+     "show": 5
+    }
+   ],
+   "chip": "CH 8 · EM WAVES"
+  },
+  {
+   "id": "em_energy",
+   "scene": "text",
+   "params": {
+    "heading": "Energy and momentum",
+    "fs": 27,
+    "items": [
+     "=u_E=\\tfrac12\\varepsilon_0E^2\\qquad u_B=\\frac{B^2}{2\\mu_0}\\qquad u_E=u_B",
+     "=\\langle u\\rangle=\\tfrac12\\varepsilon_0E_0^2",
+     "=I=\\langle u\\rangle\\,c=\\tfrac12\\,\\varepsilon_0E_0^2\\,c",
+     ">Momentum of absorbed energy $U$: $p = U/c$",
+     "-Radiation pressure: $I/c$ for total absorption"
+    ]
+   },
+   "lines": [
+    {
+     "say": "ईएम वेव ऊर्जा ले जाती है। इलेक्ट्रिक फ़ील्ड की ऊर्जा घनत्व आधा एप्सिलॉन नॉट E वर्ग होती है, और मैग्नेटिक फ़ील्ड की B वर्ग बटा दो म्यू नॉट। ये दोनों बराबर होती हैं।",
+     "show": 1
+    },
+    {
+     "say": "एक पूरे चक्र का औसत लें, तो औसत ऊर्जा घनत्व आधा एप्सिलॉन नॉट E नॉट वर्ग आता है।",
+     "show": 2
+    },
+    {
+     "say": "वेव की तीव्रता यानी इंटेंसिटी, ऊर्जा घनत्व गुणा c होती है। यानी I बराबर आधा एप्सिलॉन नॉट E नॉट वर्ग गुणा c।",
+     "show": 3
+    },
+    {
+     "say": "ईएम वेव संवेग भी ले जाती है। अगर वह ऊर्जा U सोख ली जाए, तो संवेग p बराबर U बाई c होता है। इसी वजह से प्रकाश दबाव डालता है।",
+     "show": 5
+    }
+   ],
+   "chip": "CH 8 · EM WAVES"
+  },
+  {
+   "id": "em_num",
+   "scene": "text",
+   "params": {
+    "heading": "Numericals on EM waves",
+    "fs": 26,
+    "items": [
+     "?Q1. $E_0 = 3\\ \\mathrm{V/m}$ in vacuum. Find $B_0$.",
+     "#$B_0 = E_0/c = 3/(3\\times10^{8}) = 1\\times10^{-8}\\ \\mathrm{T}$",
+     "?Q2. Frequency $6\\times10^{14}$ Hz. Find $\\lambda$.",
+     "#$\\lambda = c/f = 3\\times10^{8}/6\\times10^{14} = 5\\times10^{-7}\\ \\mathrm{m} = 500$ nm",
+     "?Q3. $\\vec E$ along $+y$, $\\vec B$ along $+z$. Direction of travel?",
+     "#$\\hat y\\times\\hat z = \\hat x$, so the wave moves along $+x$"
+    ]
+   },
+   "lines": [
+    {
+     "say": "अब तीन छोटे न्यूमेरिकल करते हैं। पहला: निर्वात में इलेक्ट्रिक फ़ील्ड का आयाम तीन वोल्ट प्रति मीटर है। चुंबकीय फ़ील्ड का आयाम निकालिए।",
+     "show": 1
+    },
+    {
+     "say": "बहुत आसान है। B नॉट बराबर E नॉट बाई c, यानी तीन बाई तीन गुणा दस की घात आठ, जो दस की घात ऋण आठ टेस्ला होता है।",
+     "show": 2
+    },
+    {
+     "say": "दूसरा: फ्रीक्वेंसी छह गुणा दस की घात चौदह हर्ट्ज़ है, तो वेवलेंथ क्या होगी?",
+     "show": 3
+    },
+    {
+     "say": "λ बराबर c बाई f, यानी पाँच गुणा दस की घात ऋण सात मीटर, यानी पाँच सौ नैनोमीटर। यह हरे रंग का प्रकाश है।",
+     "show": 4
+    },
+    {
+     "say": "तीसरा: अगर E धनात्मक y दिशा में है और B धनात्मक z दिशा में, तो वेव किस दिशा में चलेगी?",
+     "show": 5
+    },
+    {
+     "say": "वेव की दिशा E क्रॉस B की दिशा में होती है। y क्रॉस z होता है x, इसलिए वेव धनात्मक x दिशा में चलेगी।",
+     "show": 6
+    }
+   ],
+   "chip": "CH 8 · EM WAVES"
+  },
+  {
+   "id": "spectrum",
+   "scene": "diagram",
+   "params": {
+    "heading": "The electromagnetic spectrum",
+    "name": "spectrum",
+    "captions": [
+     "Radio waves",
+     "Microwaves",
+     "Infrared",
+     "Visible light",
+     "Ultraviolet",
+     "X-rays",
+     "Gamma rays",
+     "One family, one speed"
+    ]
+   },
+   "lines": [
+    {
+     "say": "अब ईएम स्पेक्ट्रम। ये सब एक ही परिवार की वेव्स हैं, बस इनकी वेवलेंथ और फ्रीक्वेंसी अलग-अलग हैं। बाएँ से दाएँ फ्रीक्वेंसी और ऊर्जा बढ़ती जाती है।",
+     "show": 0
+    },
+    {
+     "say": "सबसे पहले रेडियो वेव्स। इनकी वेवलेंथ सबसे ज़्यादा होती है। इन्हें एंटीना के दोलन करते सर्किट से पैदा किया जाता है, और ये रेडियो, टीवी और मोबाइल संचार में काम आती हैं।",
+     "show": 1
+    },
+    {
+     "say": "माइक्रोवेव्स की वेवलेंथ एक मिलीमीटर से दस सेंटीमीटर के बीच होती है। इन्हें क्लाइस्ट्रॉन या मैग्नेट्रॉन वाल्व से बनाते हैं। रडार और माइक्रोवेव ओवन इन्हीं पर चलते हैं।",
+     "show": 2
+    },
+    {
+     "say": "इन्फ्रारेड तरंगें गर्म वस्तुओं से निकलती हैं। इन्हें ऊष्मा तरंगें भी कहते हैं। रिमोट कंट्रोल, नाइट विज़न और फिज़ियोथेरेपी में इनका उपयोग होता है, और ग्रीनहाउस प्रभाव में भी इनकी भूमिका है।",
+     "show": 3
+    },
+    {
+     "say": "दृश्य प्रकाश की वेवलेंथ लगभग चार सौ से सात सौ नैनोमीटर होती है। यही वह छोटा-सा हिस्सा है जिसे हमारी आँख देख सकती है, और इसमें बैंगनी से लाल तक सारे रंग आते हैं।",
+     "show": 4
+    },
+    {
+     "say": "पराबैंगनी किरणें सूरज और विशेष लैंपों से मिलती हैं। इनका उपयोग पानी साफ़ करने, नक़ली नोट पहचानने और आँख की लेसिक सर्जरी में होता है।",
+     "show": 5
+    },
+    {
+     "say": "एक्स-रे तब बनती है जब तेज़ गति के इलेक्ट्रॉन किसी धातु के लक्ष्य से टकराते हैं। इनसे शरीर की हड्डियों की तस्वीर और हवाई अड्डे की जाँच होती है।",
+     "show": 6
+    },
+    {
+     "say": "गामा किरणें रेडियोधर्मी नाभिकों से निकलती हैं। इनकी वेवलेंथ सबसे कम और ऊर्जा सबसे ज़्यादा होती है। कैंसर के इलाज और भोजन को कीटाणुमुक्त करने में इनका उपयोग होता है।",
+     "show": 7
+    },
+    {
+     "say": "एक बात याद रखें, ये सारी तरंगें निर्वात में एक ही चाल, यानी तीन गुणा दस की घात आठ मीटर प्रति सेकंड, से चलती हैं। बस c बराबर f गुणा लैम्डा के हिसाब से फ्रीक्वेंसी और वेवलेंथ बदलती है।",
+     "show": 8
+    }
+   ],
+   "chip": "CH 8 · EM WAVES",
+   "hold": 3
+  },
+  {
+   "id": "em_recap",
+   "scene": "text",
+   "params": {
+    "heading": "Chapter 8 recap and board tips",
+    "fs": 26,
+    "items": [
+     "$I_d = \\varepsilon_0\\, d\\Phi_E/dt$ and $I = I_c + I_d$",
+     "EM waves are transverse; $\\vec E\\perp\\vec B\\perp\\vec c$; $c = E_0/B_0 = 1/\\sqrt{\\mu_0\\varepsilon_0}$",
+     "$I = \\tfrac12\\varepsilon_0E_0^2c$ and $p = U/c$",
+     ">Learn the spectrum order, source and one use for each band",
+     "Board favourite: 'why is displacement current needed?' (2-3 marks)"
+    ]
+   },
+   "lines": [
+    {
+     "say": "चैप्टर आठ का सार: डिस्प्लेसमेंट करंट बदलते इलेक्ट्रिक फ्लक्स से बनता है, और कुल करंट कंडक्शन व डिस्प्लेसमेंट का जोड़ है।",
+     "show": 1
+    },
+    {
+     "say": "ईएम वेव ट्रांसवर्स है, और c बराबर E नॉट बाई B नॉट बराबर एक बटा रूट म्यू नॉट एप्सिलॉन नॉट।",
+     "show": 2
+    },
+    {
+     "say": "तीव्रता और संवेग के सूत्र याद रखिए।",
+     "show": 3
+    },
+    {
+     "say": "स्पेक्ट्रम में हर बैंड का क्रम, स्रोत और एक उपयोग ज़रूर तैयार रखें।",
+     "show": 4
+    },
+    {
+     "say": "और बोर्ड में सबसे ज़्यादा पूछा जाने वाला सवाल है: डिस्प्लेसमेंट करंट की ज़रूरत क्यों पड़ी? इसका उत्तर हमने शुरुआत में कैपेसिटर वाले चित्र से समझा था।",
+     "show": 5
+    }
+   ],
+   "chip": "CH 8 · EM WAVES",
+   "teacher": "cheer"
+  },
+  {
+   "id": "wo_intro",
+   "scene": "text",
+   "params": {
+    "heading": "Wave optics: why do we need it?",
+    "fs": 27,
+    "items": [
+     "Ray optics: light travels in straight lines (lenses, mirrors)",
+     "It cannot explain interference, diffraction, or the colours in a soap film",
+     "Light is a wave: visible $\\lambda \\approx 400$–$700$ nm",
+     "Wave effects show up when sizes are comparable to $\\lambda$",
+     ">Huygens (1678): wave theory · Young (1801): interference · Maxwell: light is an EM wave"
+    ]
+   },
+   "lines": [
+    {
+     "say": "अब चैप्टर दस, यानी वेव ऑप्टिक्स। अब तक रे ऑप्टिक्स में हमने माना था कि प्रकाश सीधी रेखा में चलता है, और इससे लेंस और दर्पण की सारी बातें समझ आ गईं।",
+     "show": 1
+    },
+    {
+     "say": "लेकिन रे ऑप्टिक्स व्यतिकरण, विवर्तन और साबुन के बुलबुले के रंगों को नहीं समझा सकता। इनके लिए प्रकाश को तरंग मानना पड़ता है।",
+     "show": 2
+    },
+    {
+     "say": "दृश्य प्रकाश की वेवलेंथ चार सौ से सात सौ नैनोमीटर होती है। जब स्लिट या बाधा का आकार वेवलेंथ के आसपास होता है, तभी तरंग वाला व्यवहार साफ़ दिखता है।",
+     "show": 4
+    },
+    {
+     "say": "हाइगेन्स ने तरंग सिद्धांत दिया, यंग ने प्रयोग से व्यतिकरण दिखाया, और मैक्सवेल ने बताया कि प्रकाश एक इलेक्ट्रोमैग्नेटिक वेव है।",
+     "show": 5
+    }
+   ],
+   "chip": "CH 10 · WAVE OPTICS"
+  },
+  {
+   "id": "wavefront",
+   "scene": "diagram",
+   "params": {
+    "heading": "Wavefront",
+    "name": "wavefronts",
+    "captions": [
+     "Point source: spherical wavefronts",
+     "Very distant source: plane wavefronts",
+     "Linear (slit) source: cylindrical wavefronts",
+     "Rays are perpendicular to wavefronts"
+    ]
+   },
+   "lines": [
+    {
+     "say": "सबसे पहले वेवफ्रंट। किसी माध्यम में जिन सभी बिंदुओं पर तरंग का फेज़ एक जैसा हो, उन्हें जोड़ने वाली सतह को वेवफ्रंट या तरंगाग्र कहते हैं।",
+     "show": 0
+    },
+    {
+     "say": "अगर प्रकाश का स्रोत एक बिंदु है, तो वेवफ्रंट गोलाकार होते हैं। ये हर दिशा में बराबर चाल से फैलते हैं।",
+     "show": 1
+    },
+    {
+     "say": "अगर स्रोत बहुत दूर हो, तो उसका छोटा-सा हिस्सा हमें सीधा, यानी समतल वेवफ्रंट लगता है। जैसे सूरज की किरणें।",
+     "show": 2
+    },
+    {
+     "say": "और अगर स्रोत एक पतली लंबी स्लिट हो, तो वेवफ्रंट बेलनाकार बनते हैं।",
+     "show": 3
+    },
+    {
+     "say": "एक नियम हमेशा याद रखें: किरण हमेशा वेवफ्रंट के लंबवत होती है, और वेवफ्रंट आगे बढ़ने की दिशा किरण से तय होती है।",
+     "show": 4
+    }
+   ],
+   "chip": "CH 10 · WAVE OPTICS",
+   "hold": 4
+  },
+  {
+   "id": "huygens",
+   "scene": "diagram",
+   "params": {
+    "heading": "Huygens' principle",
+    "name": "huygens",
+    "captions": [
+     "Every point of a wavefront is a source of secondary wavelets",
+     "After time t the wavelets have radius v t",
+     "The forward envelope is the new wavefront",
+     "Only the forward envelope is used: no backward wave"
+    ]
+   },
+   "lines": [
+    {
+     "say": "हाइगेन्स का सिद्धांत बताता है कि वेवफ्रंट आगे कैसे बढ़ता है। इसके अनुसार, वेवफ्रंट का हर बिंदु एक नए स्रोत की तरह काम करता है, जिससे द्वितीयक तरंगिकाएँ यानी सेकेंडरी वेवलेट्स निकलती हैं।",
+     "show": 1
+    },
+    {
+     "say": "ये तरंगिकाएँ माध्यम में उसी चाल से फैलती हैं जिस चाल से मूल तरंग चल रही थी। t समय बाद हर तरंगिका की त्रिज्या v गुणा t होती है।",
+     "show": 2
+    },
+    {
+     "say": "अब इन सारी तरंगिकाओं को आगे की ओर से छूने वाली सतह, यानी उनका आवरण या एन्वेलप, t समय बाद का नया वेवफ्रंट होता है।",
+     "show": 3
+    },
+    {
+     "say": "आपके मन में सवाल आ सकता है कि पीछे की तरफ़ भी तो तरंगिकाएँ बनती हैं। उन्हें हम नहीं गिनते, क्योंकि पीछे की ओर तरंगिकाओं का आयाम शून्य माना जाता है। इसलिए कोई पश्च तरंग नहीं बनती।",
+     "show": 4
+    }
+   ],
+   "chip": "CH 10 · WAVE OPTICS",
+   "hold": 3
+  },
+  {
+   "id": "reflection",
+   "scene": "diagram",
+   "params": {
+    "heading": "Reflection by Huygens' principle",
+    "name": "reflection",
+    "captions": [
+     "Plane wavefront AB approaches the mirror",
+     "Wavelet from A has radius AE = BC",
+     "Reflected wavefront CE",
+     "Triangles ABC and AEC are congruent, so i = r"
+    ]
+   },
+   "lines": [
+    {
+     "say": "अब हाइगेन्स के सिद्धांत से परावर्तन का नियम सिद्ध करते हैं। यह बोर्ड में पाँच अंक का सवाल बन सकता है।",
+     "show": 1
+    },
+    {
+     "say": "मान लीजिए समतल वेवफ्रंट A B दर्पण पर तिरछा आ रहा है। पहले A दर्पण को छूता है, और बिंदु B को दर्पण तक पहुँचने के लिए दूरी B C तय करनी है।",
+     "show": 1
+    },
+    {
+     "say": "जितने समय में B से चलकर तरंग C पर पहुँचती है, उतने ही समय में A से निकली तरंगिका भी आगे बढ़ती है। चाल वही है, इसलिए उसकी त्रिज्या A E बराबर B C होगी।",
+     "show": 2
+    },
+    {
+     "say": "अब C से इस तरंगिका पर स्पर्श रेखा खींचिए। यही परावर्तित वेवफ्रंट C E है।",
+     "show": 3
+    },
+    {
+     "say": "अब त्रिभुज A B C और त्रिभुज A E C देखिए। दोनों में कोण B और कोण E समकोण हैं, कर्ण A C साझा है, और B C बराबर A E है।",
+     "show": 4
+    },
+    {
+     "say": "इसलिए दोनों त्रिभुज सर्वांगसम हैं, और कोण B A C बराबर कोण E C A होता है। यानी आपतन कोण i बराबर परावर्तन कोण r। नियम सिद्ध हो गया।",
+     "show": 4
+    }
+   ],
+   "chip": "CH 10 · WAVE OPTICS",
+   "hold": 4
+  },
+  {
+   "id": "refl_proof",
+   "scene": "text",
+   "params": {
+    "heading": "Proof of the law of reflection (write this in the exam)",
+    "fs": 26,
+    "items": [
+     "Plane wavefront $AB$ meets the mirror; $B$ reaches $C$ in time $\\tau$: $BC = v\\tau$",
+     "In the same time the wavelet from $A$ reaches $E$: $AE = v\\tau$, so $AE = BC$",
+     "$\\triangle ABC$ and $\\triangle AEC$: $\\angle B = \\angle E = 90^\\circ$, $AC$ common, $AE = BC$",
+     "Hence the triangles are congruent, so $\\angle BAC = \\angle ECA$",
+     "#$i = r$ (and the incident ray, reflected ray and normal lie in one plane)"
+    ]
+   },
+   "lines": [
+    {
+     "say": "इसे परीक्षा में लिखने का क्रम ऐसे रखें। पहला: B से C तक जाने में लगा समय τ है, तो B C बराबर v τ।",
+     "show": 1
+    },
+    {
+     "say": "दूसरा: उसी समय में A से निकली तरंगिका की त्रिज्या A E बराबर v τ है, इसलिए A E बराबर B C।",
+     "show": 2
+    },
+    {
+     "say": "तीसरा: दोनों त्रिभुजों में समकोण, साझा कर्ण और बराबर भुजा है, यानी आर एच एस सर्वांगसमता।",
+     "show": 3
+    },
+    {
+     "say": "चौथा: इसलिए आपतन कोण बराबर परावर्तन कोण, और आपतित किरण, परावर्तित किरण व अभिलंब एक ही तल में होते हैं।",
+     "show": 5
+    }
+   ],
+   "chip": "CH 10 · WAVE OPTICS"
+  },
+  {
+   "id": "refraction",
+   "scene": "diagram",
+   "params": {
+    "heading": "Refraction by Huygens' principle",
+    "name": "refraction",
+    "captions": [
+     "Waves slow down and bunch up in glass: λ shrinks, f is unchanged",
+     "Wavefront AB reaches the surface at A first; B takes time τ to reach C",
+     "In time τ the wavelet from A travels AE = v₂τ in glass",
+     "sin i / sin r = v₁ / v₂ = n"
+    ]
+   },
+   "lines": [
+    {
+     "say": "अब अपवर्तन। जब प्रकाश हवा से काँच में जाता है, तो उसकी चाल कम हो जाती है। फ्रीक्वेंसी वही रहती है, इसलिए वेवलेंथ भी कम हो जाती है। तस्वीर में देखिए, काँच में तरंगें पास-पास आ जाती हैं और दिशा मुड़ जाती है।",
+     "show": 1
+    },
+    {
+     "say": "अब यही बात हाइगेन्स के सिद्धांत से सिद्ध करते हैं। वेवफ्रंट A B तल पर तिरछा आता है। A पहले सतह छूता है, और B को C तक पहुँचने में समय τ लगता है, यानी B C बराबर v एक गुणा τ।",
+     "show": 2
+    },
+    {
+     "say": "इसी समय में A से निकली तरंगिका काँच के अंदर कम चाल से चलती है, इसलिए उसकी त्रिज्या A E बराबर v दो गुणा τ होगी, जो छोटी है।",
+     "show": 3
+    },
+    {
+     "say": "C से इस तरंगिका पर स्पर्श रेखा खींचने पर अपवर्तित वेवफ्रंट C E मिलता है। अब कोण i और r देखिए।",
+     "show": 3
+    },
+    {
+     "say": "त्रिभुज A B C में साइन i बराबर B C बटा A C, और त्रिभुज A E C में साइन r बराबर A E बटा A C। दोनों को भाग देने पर साइन i बटा साइन r बराबर v एक बटा v दो, जो अपवर्तनांक n है। यही स्नेल का नियम है।",
+     "show": 4
+    }
+   ],
+   "chip": "CH 10 · WAVE OPTICS",
+   "hold": 4
+  },
+  {
+   "id": "refr_text",
+   "scene": "text",
+   "params": {
+    "heading": "Refraction: results to remember",
+    "fs": 26,
+    "items": [
+     "=\\frac{\\sin i}{\\sin r}=\\frac{BC}{AE}=\\frac{v_1}{v_2}=n_{21}=\\frac{n_2}{n_1}",
+     "=n_1\\sin i=n_2\\sin r\\qquad n=\\frac{c}{v}",
+     ">Frequency does not change: $v = f\\lambda$, so $\\dfrac{v_1}{v_2}=\\dfrac{\\lambda_1}{\\lambda_2}$",
+     "Entering a denser medium: $v \\downarrow$, $\\lambda \\downarrow$, ray bends towards the normal",
+     "?Example: $\\lambda = 600$ nm in air, glass $n = 1.5$. In glass: $v = 2\\times10^{8}$ m/s, $\\lambda = 400$ nm, $f = 5\\times10^{14}$ Hz"
+    ]
+   },
+   "lines": [
+    {
+     "say": "परिणाम याद रखिए। साइन i बटा साइन r बराबर v एक बटा v दो, जो n दो एक या n दो बटा n एक के बराबर है। इसी को n एक साइन i बराबर n दो साइन r भी लिखते हैं।",
+     "show": 2
+    },
+    {
+     "say": "दूसरा, अपवर्तन में फ्रीक्वेंसी कभी नहीं बदलती। चाल और वेवलेंथ दोनों एक ही अनुपात में बदलते हैं।",
+     "show": 3
+    },
+    {
+     "say": "सघन माध्यम में चाल और वेवलेंथ दोनों घटते हैं, और किरण अभिलंब की ओर मुड़ती है।",
+     "show": 4
+    },
+    {
+     "say": "उदाहरण: हवा में छह सौ नैनोमीटर का प्रकाश n बराबर एक दशमलव पाँच वाले काँच में जाता है। चाल तीन गुणा दस की घात आठ बटा एक दशमलव पाँच, यानी दो गुणा दस की घात आठ मीटर प्रति सेकंड रह जाती है, वेवलेंथ चार सौ नैनोमीटर हो जाती है, और फ्रीक्वेंसी पाँच गुणा दस की घात चौदह हर्ट्ज़ वही रहती है।",
+     "show": 5
+    }
+   ],
+   "chip": "CH 10 · WAVE OPTICS"
+  },
+  {
+   "id": "wf_devices",
+   "scene": "text",
+   "params": {
+    "heading": "Wavefronts through lens, prism and mirror",
+    "fs": 28,
+    "items": [
+     "Convex lens: a plane wavefront becomes a **converging spherical** wavefront (the centre is delayed more)",
+     "Concave mirror: a plane wavefront becomes a converging spherical wavefront",
+     "Prism: the wavefront is **tilted** (the thick base delays it)",
+     "Concave lens: a plane wavefront becomes a diverging spherical wavefront"
+    ]
+   },
+   "lines": [
+    {
+     "say": "वेवफ्रंट से यह भी समझ आता है कि लेंस और दर्पण कैसे काम करते हैं। उत्तल लेंस का बीच का हिस्सा मोटा होता है, इसलिए वहाँ से गुज़रने में तरंग को ज़्यादा देर लगती है।",
+     "show": 1
+    },
+    {
+     "say": "नतीजा यह कि समतल वेवफ्रंट, अभिसारी गोलाकार वेवफ्रंट बन जाता है, जो फ़ोकस पर मिलता है। अवतल दर्पण भी यही करता है।",
+     "show": 2
+    },
+    {
+     "say": "प्रिज़्म में मोटा आधार तरंग को ज़्यादा रोकता है, इसलिए वेवफ्रंट तिरछा हो जाता है और प्रकाश मुड़ जाता है। अवतल लेंस उल्टा काम करके अपसारी वेवफ्रंट बनाता है।",
+     "show": 4
+    }
+   ],
+   "chip": "CH 10 · WAVE OPTICS"
+  },
+  {
+   "id": "superposition",
+   "scene": "diagram",
+   "params": {
+    "heading": "Superposition of two coherent waves",
+    "name": "superposition",
+    "captions": [
+     "In phase (φ = 0): amplitudes add",
+     "Out of phase (φ = π): they cancel",
+     "In between: partial addition"
+    ]
+   },
+   "lines": [
+    {
+     "say": "अब दो तरंगें एक ही जगह मिलती हैं तो क्या होता है, यह देखते हैं। इसे सुपरपोज़िशन का सिद्धांत कहते हैं: परिणामी विस्थापन, अलग-अलग विस्थापनों का सदिश योग होता है।",
+     "show": 0
+    },
+    {
+     "say": "अगर दोनों तरंगें एक ही फेज़ में हैं, यानी फेज़ अंतर शून्य है, तो शिखर शिखर से मिलते हैं और परिणामी आयाम दुगना हो जाता है। यह संपोषी व्यतिकरण है।",
+     "show": 1
+    },
+    {
+     "say": "अगर फेज़ अंतर पाई है, तो एक का शिखर दूसरी की घाटी से मिलता है, और परिणामी आयाम शून्य हो जाता है। यह विनाशी व्यतिकरण है।",
+     "show": 2
+    },
+    {
+     "say": "बीच के फेज़ अंतर पर आयाम बीच का आता है। इसका सूत्र है दो A कोज़ाइन फाई बटा दो।",
+     "show": 3
+    }
+   ],
+   "chip": "CH 10 · WAVE OPTICS",
+   "hold": 4
+  },
+  {
+   "id": "coherent",
+   "scene": "text",
+   "params": {
+    "heading": "Coherent and incoherent sources",
+    "fs": 25,
+    "items": [
+     "=I=I_1+I_2+2\\sqrt{I_1I_2}\\cos\\phi",
+     "=I_{max}=(\\sqrt{I_1}+\\sqrt{I_2})^2\\qquad I_{min}=(\\sqrt{I_1}-\\sqrt{I_2})^2",
+     "=I_1=I_2=I_0\\ \\Rightarrow\\ I=4I_0\\cos^2\\frac{\\phi}{2}",
+     ">Coherent: constant phase difference → sustained interference with fixed bright and dark places",
+     "-Incoherent: phase changes randomly (every $\\sim10^{-10}$ s) → $I = I_1 + I_2$, no fringes",
+     "-That is why two separate bulbs cannot show interference"
+    ]
+   },
+   "lines": [
+    {
+     "say": "अब आता है एक बहुत ज़रूरी विषय: कला संबद्ध यानी कोहेरेंट स्रोत। दो स्रोत कोहेरेंट तब कहलाते हैं जब उनके बीच का फेज़ अंतर समय के साथ स्थिर रहे।",
+     "show": 4
+    },
+    {
+     "say": "ऐसे स्रोतों के लिए परिणामी तीव्रता है, I एक प्लस I दो प्लस दो रूट I एक I दो कोज़ाइन फाई। आख़िरी पद व्यतिकरण पद है।",
+     "show": 1
+    },
+    {
+     "say": "इससे अधिकतम तीव्रता रूट I एक प्लस रूट I दो का वर्ग आती है, और न्यूनतम तीव्रता रूट I एक माइनस रूट I दो का वर्ग।",
+     "show": 2
+    },
+    {
+     "say": "अगर दोनों की तीव्रता बराबर I नॉट हो, तो I बराबर चार I नॉट कोज़ाइन वर्ग फाई बटा दो हो जाती है। ज़्यादातर न्यूमेरिकल इसी पर आते हैं।",
+     "show": 3
+    },
+    {
+     "say": "इसके उलट, अलग-अलग बल्बों से निकला प्रकाश इनकोहेरेंट होता है, क्योंकि परमाणुओं के उत्सर्जन का फेज़ लगभग दस की घात ऋण दस सेकंड में बदल जाता है। इसलिए तीव्रताएँ बस जुड़ती हैं, और कोई फ्रिंज नहीं दिखती।",
+     "show": 6
+    }
+   ],
+   "chip": "CH 10 · WAVE OPTICS"
+  },
+  {
+   "id": "interf_cond",
+   "scene": "diagram",
+   "params": {
+    "heading": "Constructive and destructive interference",
+    "name": "ripple",
+    "captions": [
+     "One source: ripples spread out evenly",
+     "Two coherent sources: a stable interference pattern",
+     "Yellow lines: constructive (Δ = nλ). Cyan lines: destructive (Δ = (n+½)λ)"
+    ]
+   },
+   "lines": [
+    {
+     "say": "पानी की सतह पर एक स्रोत से तरंगें एक जैसी फैलती हैं।",
+     "show": 1
+    },
+    {
+     "say": "लेकिन दो कोहेरेंट स्रोत हों, तो कई जगह तरंगें बहुत ऊँची हो जाती हैं, और कई जगह बिल्कुल शांत। यह पैटर्न समय के साथ स्थिर बना रहता है।",
+     "show": 2
+    },
+    {
+     "say": "पीली रेखाओं पर पथांतर λ का पूर्ण गुणज है, यानी Δ बराबर n λ, फेज़ अंतर दो n पाई, और वहाँ संपोषी व्यतिकरण होता है।",
+     "show": 3
+    },
+    {
+     "say": "नीली रेखाओं पर पथांतर आधे λ का विषम गुणज है, यानी Δ बराबर n प्लस आधा गुणा λ, फेज़ अंतर दो n प्लस एक गुणा पाई, और वहाँ विनाशी व्यतिकरण होता है।",
+     "show": 3
+    }
+   ],
+   "chip": "CH 10 · WAVE OPTICS",
+   "hold": 5
+  },
+  {
+   "id": "interf_num",
+   "scene": "text",
+   "params": {
+    "heading": "Numericals on intensity",
+    "fs": 26,
+    "items": [
+     "?Q1. Two coherent sources have intensity ratio $9:1$. Find $I_{max}/I_{min}$.",
+     "=\\frac{a_1}{a_2}=\\sqrt{9}=3\\ \\Rightarrow\\ \\frac{I_{max}}{I_{min}}=\\frac{(a_1+a_2)^2}{(a_1-a_2)^2}=\\frac{(3+1)^2}{(3-1)^2}=\\frac{16}{4}$",
+     "#$I_{max}:I_{min}=4:1$",
+     "?Q2. Two slits give intensity $I_0$ each. Intensity where path difference $=\\lambda/3$?",
+     "=\\phi=\\frac{2\\pi}{\\lambda}\\cdot\\frac{\\lambda}{3}=\\frac{2\\pi}{3},\\quad I=4I_0\\cos^2\\frac{\\pi}{3}=4I_0\\cdot\\frac14",
+     "#$I = I_0$"
+    ]
+   },
+   "lines": [
+    {
+     "say": "दो न्यूमेरिकल देखते हैं। पहला: दो कोहेरेंट स्रोतों की तीव्रताओं का अनुपात नौ अनुपात एक है। अधिकतम और न्यूनतम तीव्रता का अनुपात निकालिए।",
+     "show": 1
+    },
+    {
+     "say": "तीव्रता आयाम के वर्ग के अनुपाती होती है, इसलिए आयामों का अनुपात रूट नौ, यानी तीन अनुपात एक। अब I अधिकतम बटा I न्यूनतम बराबर तीन प्लस एक का वर्ग बटा तीन माइनस एक का वर्ग, यानी सोलह बटा चार।",
+     "show": 2
+    },
+    {
+     "say": "उत्तर है चार अनुपात एक।",
+     "show": 3
+    },
+    {
+     "say": "दूसरा: दो स्लिटों से प्रत्येक की तीव्रता I नॉट है। जहाँ पथांतर λ बटा तीन है, वहाँ तीव्रता क्या होगी?",
+     "show": 4
+    },
+    {
+     "say": "फेज़ अंतर बराबर दो पाई बटा λ गुणा λ बटा तीन, यानी दो पाई बटा तीन। I बराबर चार I नॉट कोज़ाइन वर्ग पाई बटा तीन। कोज़ाइन साठ डिग्री आधा है, तो वर्ग एक चौथाई, और तीव्रता सीधे I नॉट आ जाती है।",
+     "show": 5
+    },
+    {
+     "say": "यह छोटा सवाल बोर्ड में कई बार आ चुका है, इसलिए सूत्र चार I नॉट कोज़ाइन वर्ग फाई बटा दो पक्का याद रखिए।",
+     "show": 6
+    }
+   ],
+   "chip": "CH 10 · WAVE OPTICS"
+  },
+  {
+   "id": "ydse_setup",
+   "scene": "diagram",
+   "params": {
+    "heading": "Young's double slit experiment",
+    "name": "ydse",
+    "captions": [
+     "Source S, a slit S₁ and S₂ (gap d), and a screen at distance D",
+     "Waves from S₁ and S₂ travel different paths to a point P",
+     "Path difference Δ = S₂P − S₁P = d sinθ ≈ d y / D",
+     "Bright fringe: Δ = nλ.  Dark fringe: Δ = (n + ½)λ"
+    ]
+   },
+   "lines": [
+    {
+     "say": "अब वेव ऑप्टिक्स का सबसे महत्वपूर्ण प्रयोग: यंग का द्विस्लिट प्रयोग। इसमें एक एकवर्णी स्रोत S से प्रकाश पहले एक पतली स्लिट पर पड़ता है, और फिर दो बहुत पास-पास की स्लिटों S एक और S दो पर।",
+     "show": 1
+    },
+    {
+     "say": "दोनों स्लिटें एक ही तरंगाग्र से प्रकाश लेती हैं, इसलिए वे कोहेरेंट स्रोतों की तरह काम करती हैं। यही इस प्रयोग की सबसे चतुर बात है। स्लिटों के बीच की दूरी d है और उनसे पर्दे की दूरी D है।",
+     "show": 1
+    },
+    {
+     "say": "पर्दे पर किसी बिंदु P पर दोनों स्लिटों से आने वाली तरंगें अलग-अलग दूरी तय करके पहुँचती हैं, इसलिए उनमें पथांतर होता है।",
+     "show": 2
+    },
+    {
+     "say": "छोटे कोणों के लिए यह पथांतर Δ बराबर d साइन थीटा, यानी लगभग d गुणा y बटा D होता है, जहाँ y केंद्र से बिंदु P की दूरी है।",
+     "show": 3
+    },
+    {
+     "say": "जहाँ पथांतर λ का पूर्ण गुणज होता है, यानी Δ बराबर n λ, वहाँ दोनों तरंगें एक ही फेज़ में मिलती हैं और चमकीली फ्रिंज बनती है।",
+     "show": 4
+    },
+    {
+     "say": "और जहाँ पथांतर Δ बराबर n प्लस आधा गुणा λ होता है, वहाँ तरंगें विपरीत फेज़ में मिलती हैं और अंधेरी फ्रिंज बनती है। बीच में, जहाँ n बराबर शून्य है, केंद्रीय चमकीली फ्रिंज होती है।",
+     "show": 4
+    }
+   ],
+   "chip": "CH 10 · WAVE OPTICS",
+   "hold": 4
+  },
+  {
+   "id": "ydse_derive",
+   "scene": "text",
+   "params": {
+    "heading": "Fringe width: derivation",
+    "fs": 25,
+    "items": [
+     "=(S_2P)^2-(S_1P)^2=\\left(D^2+\\left(y+\\tfrac d2\\right)^2\\right)-\\left(D^2+\\left(y-\\tfrac d2\\right)^2\\right)=2yd",
+     "=\\Delta=S_2P-S_1P=\\frac{2yd}{S_2P+S_1P}\\approx\\frac{2yd}{2D}=\\frac{yd}{D}",
+     "=\\text{Bright: }\\frac{yd}{D}=n\\lambda\\ \\Rightarrow\\ y_n=\\frac{n\\lambda D}{d}",
+     "=\\text{Dark: }\\frac{yd}{D}=\\left(n+\\tfrac12\\right)\\lambda\\ \\Rightarrow\\ y_n=\\frac{(n+\\frac12)\\lambda D}{d}",
+     "=\\beta=y_{n+1}-y_n=\\frac{\\lambda D}{d}"
+    ]
+   },
+   "lines": [
+    {
+     "say": "अब फ्रिंज की चौड़ाई निकालते हैं। पहले दोनों स्लिटों से बिंदु P की दूरियों के वर्गों का अंतर लेते हैं। पाइथागोरस से एस दो पी वर्ग माइनस एस एक पी वर्ग बराबर दो y d आता है।",
+     "show": 1
+    },
+    {
+     "say": "इसे हम ऐसे लिखते हैं: पथांतर Δ बराबर दो y d बटा दोनों दूरियों का योग। क्योंकि D बहुत बड़ा है, दोनों दूरियों का योग लगभग दो D है। इसलिए Δ बराबर y d बटा D।",
+     "show": 2
+    },
+    {
+     "say": "चमकीली फ्रिंज के लिए Δ बराबर n λ रखने पर y n बराबर n λ D बटा d आता है।",
+     "show": 3
+    },
+    {
+     "say": "अंधेरी फ्रिंज के लिए Δ बराबर n प्लस आधा गुणा λ रखने पर y n बराबर n प्लस आधा गुणा λ D बटा d।",
+     "show": 4
+    },
+    {
+     "say": "लगातार दो चमकीली या दो अंधेरी फ्रिंजों के बीच की दूरी, यानी फ्रिंज की चौड़ाई, बीटा बराबर λ D बटा d होती है। यह सभी फ्रिंजों के लिए एक समान है, यानी फ्रिंजें बराबर दूरी पर बनती हैं।",
+     "show": 5
+    }
+   ],
+   "chip": "CH 10 · WAVE OPTICS"
+  },
+  {
+   "id": "ydse_pattern",
+   "scene": "diagram",
+   "params": {
+    "heading": "What decides the fringe width?  β = λD/d",
+    "name": "ydse_pattern",
+    "captions": [
+     "Bright and dark fringes alternate with equal width β",
+     "β is the distance between two successive bright (or dark) fringes",
+     "Larger wavelength (red): wider fringes",
+     "Smaller wavelength (blue): narrower fringes",
+     "Larger slit separation d: narrower fringes",
+     "Larger screen distance D: wider fringes"
+    ]
+   },
+   "lines": [
+    {
+     "say": "पर्दे पर तीव्रता बदलती रहती है, और चमकीली और अंधेरी फ्रिंजें बारी-बारी से बनती हैं।",
+     "show": 1
+    },
+    {
+     "say": "दो लगातार चमकीली फ्रिंजों के बीच की दूरी ही फ्रिंज की चौड़ाई बीटा है, और बीटा बराबर λ D बटा d।",
+     "show": 2
+    },
+    {
+     "say": "अब देखिए यह किन चीज़ों पर निर्भर करता है। अगर वेवलेंथ बढ़ाएँ, जैसे नीले की जगह लाल प्रकाश लें, तो फ्रिंजें चौड़ी हो जाती हैं।",
+     "show": 3
+    },
+    {
+     "say": "और नीला प्रकाश लें, तो फ्रिंजें पतली हो जाती हैं।",
+     "show": 4
+    },
+    {
+     "say": "अगर स्लिटों के बीच की दूरी d दुगुनी कर दें, तो फ्रिंज की चौड़ाई आधी रह जाती है। इसीलिए स्लिटें बहुत पास-पास रखनी पड़ती हैं, ताकि फ्रिंजें आँख से दिखें।",
+     "show": 5
+    },
+    {
+     "say": "और पर्दे की दूरी D दुगुनी करने पर फ्रिंज की चौड़ाई भी दुगुनी हो जाती है। यानी बीटा, λ और D के समानुपाती और d के व्युत्क्रमानुपाती है।",
+     "show": 6
+    }
+   ],
+   "chip": "CH 10 · WAVE OPTICS",
+   "hold": 4
+  },
+  {
+   "id": "ydse_extra",
+   "scene": "text",
+   "params": {
+    "heading": "Important results and questions",
+    "fs": 26,
+    "items": [
+     ">Angular fringe width: $\\theta = \\dfrac{\\beta}{D} = \\dfrac{\\lambda}{d}$",
+     "-In a medium of index $\\mu$: $\\lambda' = \\lambda/\\mu$, so $\\beta' = \\dfrac{\\beta}{\\mu}$ (set-up dipped in water: $\\beta$ reduces)",
+     "-White light: central fringe is white; coloured fringes around it (violet closest, red farthest) because $\\beta \\propto \\lambda$",
+     "-If one slit is covered, the fringes vanish and a single-slit pattern remains",
+     "-Fringes of equal width and nearly equal intensity: ideal two-slit interference"
+    ]
+   },
+   "lines": [
+    {
+     "say": "अब कुछ बहुत ज़रूरी बातें, जो बोर्ड में सैद्धांतिक प्रश्नों के रूप में आती हैं।",
+     "show": 0
+    },
+    {
+     "say": "पहली, कोणीय फ्रिंज चौड़ाई। बीटा बटा D बराबर λ बटा d। यह D पर निर्भर नहीं करती।",
+     "show": 1
+    },
+    {
+     "say": "दूसरी, अगर पूरा सेट-अप पानी में डुबो दें, तो वेवलेंथ λ बटा μ हो जाती है, इसलिए फ्रिंज की चौड़ाई भी घटकर बीटा बटा μ रह जाती है।",
+     "show": 2
+    },
+    {
+     "say": "तीसरी, अगर सफ़ेद प्रकाश इस्तेमाल करें, तो केंद्र पर सारे रंग संपोषी होते हैं, इसलिए केंद्रीय फ्रिंज सफ़ेद होती है। इसके दोनों ओर रंगीन फ्रिंजें बनती हैं, जिनमें बैंगनी सबसे पास और लाल सबसे दूर होता है।",
+     "show": 3
+    },
+    {
+     "say": "और चौथी, अगर एक स्लिट को ढक दें, तो व्यतिकरण वाली फ्रिंजें गायब हो जाती हैं और बस एक चौड़ा धुंधला पैटर्न दिखता है।",
+     "show": 4
+    }
+   ],
+   "chip": "CH 10 · WAVE OPTICS"
+  },
+  {
+   "id": "ydse_num",
+   "scene": "text",
+   "params": {
+    "heading": "Numericals: Young's experiment",
+    "fs": 24,
+    "items": [
+     "?Q1. $\\lambda = 600$ nm, $d = 1$ mm, $D = 1$ m. Find $\\beta$ and the position of the 10th bright fringe.",
+     "=\\beta=\\frac{\\lambda D}{d}=\\frac{600\\times10^{-9}\\times1}{10^{-3}}=6\\times10^{-4}\\ \\mathrm{m}=0.6\\ \\mathrm{mm},\\quad y_{10}=10\\beta=6\\ \\mathrm{mm}",
+     "?Q2. The set-up is now immersed in water ($\\mu = 4/3$). New $\\beta$?",
+     "#$\\beta' = \\beta/\\mu = 0.6\\times\\frac34 = 0.45$ mm",
+     "?Q3. $\\beta = 3$ mm, $d = 0.2$ mm, $D = 1$ m. Find $\\lambda$.",
+     "#$\\lambda = \\dfrac{\\beta d}{D} = \\dfrac{3\\times10^{-3}\\times0.2\\times10^{-3}}{1} = 6\\times10^{-7}$ m $= 600$ nm"
+    ]
+   },
+   "lines": [
+    {
+     "say": "अब न्यूमेरिकल। पहला: λ छह सौ नैनोमीटर, d एक मिलीमीटर, D एक मीटर। फ्रिंज की चौड़ाई और दसवीं चमकीली फ्रिंज की स्थिति निकालिए।",
+     "show": 1
+    },
+    {
+     "say": "बीटा बराबर λ D बटा d। मान रखने पर छह गुणा दस की घात ऋण चार मीटर, यानी शून्य दशमलव छह मिलीमीटर। दसवीं चमकीली फ्रिंज केंद्र से दस गुणा बीटा, यानी छह मिलीमीटर दूर होगी।",
+     "show": 2
+    },
+    {
+     "say": "दूसरा: अब यही सेट-अप पानी में डुबो देते हैं, जिसका अपवर्तनांक चार बटा तीन है। नई फ्रिंज चौड़ाई क्या होगी?",
+     "show": 3
+    },
+    {
+     "say": "बीटा प्राइम बराबर बीटा बटा μ, यानी शून्य दशमलव छह गुणा तीन बटा चार, जो शून्य दशमलव चार पाँच मिलीमीटर आता है।",
+     "show": 4
+    },
+    {
+     "say": "तीसरा: फ्रिंज चौड़ाई तीन मिलीमीटर, d शून्य दशमलव दो मिलीमीटर, D एक मीटर है। तरंगदैर्ध्य निकालिए।",
+     "show": 5
+    },
+    {
+     "say": "λ बराबर बीटा गुणा d बटा D, यानी छह गुणा दस की घात ऋण सात मीटर, यानी छह सौ नैनोमीटर। हर बार इकाइयाँ मीटर में बदलना न भूलें।",
+     "show": 6
+    }
+   ],
+   "chip": "CH 10 · WAVE OPTICS"
+  },
+  {
+   "id": "diffraction",
+   "scene": "diagram",
+   "params": {
+    "heading": "Diffraction at a single slit",
+    "name": "single_slit",
+    "captions": [
+     "Each point across the slit sends out a wavelet",
+     "First minimum: a sinθ = λ",
+     "Intensity: a broad bright central maximum, weak side maxima",
+     "Central maximum width = 2λD / a",
+     "A narrower slit gives a wider central maximum"
+    ]
+   },
+   "lines": [
+    {
+     "say": "अब विवर्तन, यानी डिफ्रैक्शन। जब प्रकाश किसी संकरी स्लिट से गुज़रता है, तो वह सीधा न जाकर ज्यामितीय छाया के भीतर भी मुड़कर फैल जाता है। यही विवर्तन है।",
+     "show": 0
+    },
+    {
+     "say": "हाइगेन्स के सिद्धांत से समझिए: स्लिट के हर बिंदु से तरंगिकाएँ निकलती हैं, और पर्दे पर ये सब आपस में व्यतिकरण करती हैं।",
+     "show": 1
+    },
+    {
+     "say": "पर्दे पर पहली अंधेरी जगह तब बनती है जब स्लिट के दोनों आधे हिस्सों से आने वाली तरंगों में λ बटा दो का पथांतर हो। तब हर जोड़ी नष्ट हो जाती है। इसकी शर्त है a साइन थीटा बराबर λ।",
+     "show": 2
+    },
+    {
+     "say": "बाक़ी अंधेरी जगहें a साइन थीटा बराबर n λ पर बनती हैं, जहाँ n एक, दो, तीन आदि है।",
+     "show": 2
+    },
+    {
+     "say": "तीव्रता का ग्राफ़ देखिए। बीच में एक चौड़ी, बहुत चमकीली केंद्रीय अधिकतम तीव्रता है, और दोनों ओर बहुत कमज़ोर द्वितीयक अधिकतम। पहला द्वितीयक अधिकतम केंद्रीय का केवल लगभग पाँच प्रतिशत होता है।",
+     "show": 3
+    },
+    {
+     "say": "केंद्रीय अधिकतम की कोणीय चौड़ाई दो λ बटा a है, और पर्दे पर रैखिक चौड़ाई दो λ D बटा a।",
+     "show": 4
+    },
+    {
+     "say": "अब ध्यान दीजिए: अगर स्लिट की चौड़ाई a कम करें, तो केंद्रीय अधिकतम चौड़ा हो जाता है। यानी स्लिट जितनी संकरी, प्रकाश उतना ज़्यादा फैलता है। विवर्तन तभी साफ़ दिखता है जब a, λ के आसपास हो।",
+     "show": 5
+    }
+   ],
+   "chip": "CH 10 · WAVE OPTICS",
+   "hold": 4
+  },
+  {
+   "id": "diff_eq",
+   "scene": "text",
+   "params": {
+    "heading": "Single-slit diffraction: key formulas",
+    "fs": 26,
+    "items": [
+     "=a\\sin\\theta=n\\lambda\\quad(n=\\pm1,\\pm2,\\dots)\\ \\text{ minima}",
+     "=\\text{angular half-width of central maximum: }\\theta\\approx\\frac{\\lambda}{a}",
+     "=\\text{width of central maximum: }2y_1=\\frac{2\\lambda D}{a}",
+     ">Central maximum is the brightest and twice as wide as the others; side maxima fall rapidly in intensity",
+     "?Q. $a = 0.2$ mm, $\\lambda = 600$ nm, $D = 1$ m. Width of central maximum?",
+     "#$\\dfrac{2\\lambda D}{a} = \\dfrac{2\\times600\\times10^{-9}\\times1}{0.2\\times10^{-3}} = 6\\times10^{-3}$ m $= 6$ mm (halve $a$ → 12 mm)"
+    ]
+   },
+   "lines": [
+    {
+     "say": "मुख्य सूत्र एक बार फिर देख लेते हैं। अंधेरी जगहें a साइन थीटा बराबर n λ पर, जहाँ n प्लस माइनस एक, दो, तीन।",
+     "show": 1
+    },
+    {
+     "say": "केंद्रीय अधिकतम की कोणीय आधी चौड़ाई λ बटा a, और पूरी रैखिक चौड़ाई दो λ D बटा a होती है। ध्यान रखिए, केंद्रीय अधिकतम बाक़ी सब से दुगुना चौड़ा होता है।",
+     "show": 3
+    },
+    {
+     "say": "एक न्यूमेरिकल: स्लिट की चौड़ाई शून्य दशमलव दो मिलीमीटर, λ छह सौ नैनोमीटर और D एक मीटर है। केंद्रीय अधिकतम की चौड़ाई निकालिए।",
+     "show": 5
+    },
+    {
+     "say": "दो λ D बटा a बराबर दो गुणा छह सौ गुणा दस की घात ऋण नौ बटा शून्य दशमलव दो गुणा दस की घात ऋण तीन, यानी छह मिलीमीटर। अगर स्लिट आधी कर दें, तो यह बारह मिलीमीटर हो जाएगी।",
+     "show": 6
+    }
+   ],
+   "chip": "CH 10 · WAVE OPTICS"
+  },
+  {
+   "id": "compare",
+   "scene": "text",
+   "params": {
+    "heading": "Interference vs diffraction",
+    "table": {
+     "fs": 22,
+     "cols": [
+      "Point",
+      "Interference (Young)",
+      "Diffraction (single slit)"
+     ],
+     "rows": [
+      [
+       "Origin",
+       "Superposition of waves from two coherent slits",
+       "Superposition of wavelets from different parts of one slit"
+      ],
+      [
+       "Fringe width",
+       "All fringes equal, $\\beta = \\lambda D/d$",
+       "Unequal: central maximum is twice as wide"
+      ],
+      [
+       "Intensity",
+       "Bright fringes nearly equally bright",
+       "Falls off rapidly away from the centre"
+      ],
+      [
+       "Minima",
+       "Dark fringes: $\\Delta = (n+\\tfrac12)\\lambda$",
+       "Dark fringes: $a\\sin\\theta = n\\lambda$"
+      ],
+      [
+       "Fringes",
+       "Large number of fringes",
+       "A few fringes of decreasing brightness"
+      ]
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "अब इंटरफेरेंस और डिफ्रैक्शन की तुलना, जो बोर्ड में तीन अंक का लोकप्रिय सवाल है।",
+     "show": 0
+    },
+    {
+     "say": "व्यतिकरण में दो कोहेरेंट स्लिटों की तरंगें मिलती हैं, जबकि विवर्तन में एक ही स्लिट के अलग-अलग हिस्सों की तरंगिकाएँ।",
+     "show": 1
+    },
+    {
+     "say": "व्यतिकरण में सारी फ्रिंजें बराबर चौड़ाई की होती हैं, और विवर्तन में केंद्रीय अधिकतम सबसे चौड़ा होता है।",
+     "show": 2
+    },
+    {
+     "say": "व्यतिकरण में चमकीली फ्रिंजों की तीव्रता लगभग बराबर रहती है, लेकिन विवर्तन में केंद्र से दूर जाने पर तीव्रता तेज़ी से घटती है।",
+     "show": 3
+    },
+    {
+     "say": "और अंधेरी फ्रिंजों की शर्तें भी अलग हैं: एक में पथांतर n प्लस आधा गुणा λ, दूसरे में a साइन थीटा बराबर n λ।",
+     "show": 4
+    },
+    {
+     "say": "व्यतिकरण में बहुत सारी फ्रिंजें दिखती हैं, और विवर्तन में थोड़ी सी, जिनकी चमक तेज़ी से घटती जाती है।",
+     "show": 5
+    }
+   ],
+   "chip": "CH 10 · WAVE OPTICS"
+  },
+  {
+   "id": "board_tips",
+   "scene": "text",
+   "params": {
+    "heading": "Board exam: most asked questions",
+    "fs": 26,
+    "items": [
+     "Why is displacement current needed? Write the Ampere–Maxwell law. (2–3 marks)",
+     "Properties of EM waves / uses of each part of the EM spectrum (2–3 marks)",
+     "Prove reflection or refraction using Huygens' principle (5 marks, with a neat figure)",
+     "Fringe width $\\beta = \\lambda D/d$ and what changes it (3 marks)",
+     "Interference vs diffraction; width of central maximum (3 marks)",
+     ">Always draw the figure, write the formula, convert units to SI, then substitute"
+    ]
+   },
+   "lines": [
+    {
+     "say": "अब परीक्षा की तैयारी के कुछ सुझाव। सबसे ज़्यादा पूछे जाने वाले सवाल ये हैं।",
+     "show": 0
+    },
+    {
+     "say": "एक: डिस्प्लेसमेंट करंट की ज़रूरत क्यों पड़ी, और एम्पीयर–मैक्सवेल नियम लिखिए।",
+     "show": 1
+    },
+    {
+     "say": "दो: ईएम वेव के गुण, और स्पेक्ट्रम के हर हिस्से के उपयोग।",
+     "show": 2
+    },
+    {
+     "say": "तीन: हाइगेन्स के सिद्धांत से परावर्तन या अपवर्तन का प्रमाण, जिसमें साफ़ और सही चित्र बनाना बहुत ज़रूरी है।",
+     "show": 3
+    },
+    {
+     "say": "चार: फ्रिंज चौड़ाई का सूत्र और उसे बदलने वाली बातें। पाँच: व्यतिकरण और विवर्तन में अंतर, और केंद्रीय अधिकतम की चौड़ाई।",
+     "show": 5
+    },
+    {
+     "say": "न्यूमेरिकल में हमेशा चित्र बनाइए, सूत्र लिखिए, इकाइयाँ एसआई में बदलिए, और फिर मान रखिए। इससे चरणों के अंक पक्के मिलते हैं।",
+     "show": 6
+    }
+   ],
+   "chip": "CH 10 · WAVE OPTICS",
+   "teacher": "point"
+  },
+  {
+   "id": "final",
+   "scene": "text",
+   "params": {
+    "heading": "Final summary",
+    "fs": 25,
+    "items": [
+     "$I_d = \\varepsilon_0\\, d\\Phi_E/dt$ · EM waves: transverse, $c = 1/\\sqrt{\\mu_0\\varepsilon_0}$, $E_0/B_0 = c$",
+     "Spectrum: radio → microwave → IR → visible → UV → X-ray → gamma",
+     "Huygens: envelope of secondary wavelets gives the new wavefront; $i = r$ and $\\sin i/\\sin r = v_1/v_2$",
+     "$I = I_1 + I_2 + 2\\sqrt{I_1I_2}\\cos\\phi$; bright $\\Delta = n\\lambda$, dark $\\Delta = (n+\\tfrac12)\\lambda$",
+     "Young's double slit: $\\beta = \\lambda D/d$, $\\beta' = \\beta/\\mu$ in a medium",
+     "Single slit: minima $a\\sin\\theta = n\\lambda$, central width $2\\lambda D/a$"
+    ]
+   },
+   "lines": [
+    {
+     "say": "चलिए, पूरे लेक्चर का सार एक नज़र में देखते हैं।",
+     "show": 0
+    },
+    {
+     "say": "डिस्प्लेसमेंट करंट बदलते इलेक्ट्रिक फ्लक्स से बनता है, और ईएम वेव ट्रांसवर्स है जिसकी चाल एक बटा रूट म्यू नॉट एप्सिलॉन नॉट है।",
+     "show": 1
+    },
+    {
+     "say": "स्पेक्ट्रम का क्रम: रेडियो, माइक्रोवेव, इन्फ्रारेड, दृश्य प्रकाश, पराबैंगनी, एक्स-रे और गामा।",
+     "show": 2
+    },
+    {
+     "say": "हाइगेन्स के सिद्धांत से परावर्तन में i बराबर r, और अपवर्तन में साइन i बटा साइन r बराबर v एक बटा v दो।",
+     "show": 3
+    },
+    {
+     "say": "व्यतिकरण में तीव्रता का सूत्र याद रखिए, चमकीली फ्रिंज पर Δ बराबर n λ, और अंधेरी पर n प्लस आधा गुणा λ।",
+     "show": 4
+    },
+    {
+     "say": "यंग के प्रयोग में फ्रिंज चौड़ाई बीटा बराबर λ D बटा d, और माध्यम में बीटा बटा μ।",
+     "show": 5
+    },
+    {
+     "say": "और एकल स्लिट विवर्तन में अंधेरी जगहें a साइन थीटा बराबर n λ पर, केंद्रीय चौड़ाई दो λ D बटा a।",
+     "show": 6
+    }
+   ],
+   "chip": "CH 10 · WAVE OPTICS",
+   "teacher": "cheer"
+  },
+  {
+   "id": "outro",
+   "scene": "title",
+   "params": {
+    "title": "All the best for your boards!",
+    "subtitle": "Revise the diagrams and derivations once more"
+   },
+   "lines": [
+    {
+     "say": "यहीं पर हमारा लेक्चर पूरा होता है। आपने इलेक्ट्रोमैग्नेटिक वेव्स और वेव ऑप्टिक्स का पूरा सिलेबस देख लिया।"
+    },
+    {
+     "say": "एक बार पूरे चित्र और प्रमाण खुद बनाकर देखिए, और फिर पिछले सालों के प्रश्न हल कीजिए। आपको बोर्ड परीक्षा के लिए बहुत-बहुत शुभकामनाएँ!"
+    }
+   ],
+   "chip": "CBSE CLASS 12",
+   "teacher": "wave"
+  }
+ ]
+}

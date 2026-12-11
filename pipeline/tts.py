@@ -17,6 +17,8 @@ SR = 44100
 KOKORO_URL = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
 KOKORO_FILES = ["kokoro-v1.0.int8.onnx", "voices-v1.0.bin"]
 DEFAULT_VOICE = {"edge": "en-US-AndrewNeural", "kokoro": "am_michael", "elevenlabs": "pNInz6obpgDQGcFmaJgB"}
+DEFAULT_VOICE_HI = {"edge": "hi-IN-MadhurNeural", "kokoro": "hm_omega", "elevenlabs": "pNInz6obpgDQGcFmaJgB"}
+LANG = "en-us"   # set to "hi" for Hindi/Hinglish (Devanagari) narration
 WORD_RE = re.compile(r"\S+")
 
 
@@ -75,7 +77,7 @@ def _kokoro_line(text, voice, speed):
         from kokoro_onnx import Kokoro
         m, v = _ensure_kokoro()
         _kokoro = Kokoro(str(m), str(v))
-    s, sr = _kokoro.create(text, voice=voice, speed=speed, lang="en-us")
+    s, sr = _kokoro.create(text, voice=voice, speed=speed, lang=LANG)
     path = ROOT / "work" / "_kokoro_tmp.wav"; path.parent.mkdir(exist_ok=True)
     sf.write(path, s, sr)
     x = _load_wav(path)
@@ -133,7 +135,8 @@ ENGINES = {"edge": _edge_line, "kokoro": _kokoro_line, "elevenlabs": _eleven_lin
 
 
 def synthesize_line(text, engine, voice, speed):
-    return ENGINES[engine](text, voice or DEFAULT_VOICE[engine], speed)
+    table = DEFAULT_VOICE_HI if LANG == "hi" else DEFAULT_VOICE
+    return ENGINES[engine](text, voice or table[engine], speed)
 
 
 def pick_engine(engine: str, probe_text="Testing.") -> str:

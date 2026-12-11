@@ -4,6 +4,13 @@
   "private": true,
   "type": "module",
   "description": "Free 3D explainer Shorts pipeline: Three.js renderer + local TTS + FFmpeg",
-  "scripts": { "render": "node render/render.js" },
-  "dependencies": { "three": "0.170.0", "playwright": "^1.49.0" }
+  "scripts": {
+    "render": "node render/render.js"
+  },
+  "dependencies": {
+    "@fontsource/noto-sans-devanagari": "^5.1.0",
+    "katex": "^0.16.11",
+    "playwright": "^1.49.0",
+    "three": "0.170.0"
+  }
 }
