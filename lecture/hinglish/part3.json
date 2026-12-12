@@ -1,0 +1,84 @@
+{
+ "ydse_setup": [
+  "Ab wave optics ka sabse important experiment: Young's double slit experiment. Isme ek monochromatic source S se light pehle ek patli slit par padti hai, aur phir do bahut paas-paas ki slits S one aur S two par.",
+  "Dono slits ek hi wavefront se light leti hain, isliye ye coherent sources ki tarah kaam karti hain. Yahi is experiment ki sabse clever baat hai. Slits ke beech ki distance d hai aur unse screen ki distance D hai.",
+  "Screen par kisi point P par dono slits se aane wali waves alag-alag distance tay karke pahunchti hain, isliye unmein path difference hota hai.",
+  "Chhote angles ke liye ye path difference delta equals d sine theta, yaani lagbhag d times y by D hota hai, jahan y center se point P ki distance hai.",
+  "Jahan path difference wavelength ka integer multiple hota hai, yaani delta equals n lambda, wahan dono waves same phase mein milti hain aur bright fringe banti hai.",
+  "Aur jahan path difference delta equals n plus half times lambda hota hai, wahan waves opposite phase mein milti hain aur dark fringe banti hai. Beech mein, jahan n equals zero hai, central bright fringe hoti hai."
+ ],
+ "ydse_derive": [
+  "Ab fringe width nikalte hain. Pehle dono slits se point P ki distances ke squares ka difference lete hain. Pythagoras se S two P square minus S one P square equals two y d aata hai.",
+  "Ise hum aise likhte hain: path difference delta equals two y d by dono distances ka sum. Kyunki D bahut bada hai, dono distances ka sum lagbhag two D hai. Isliye delta equals y d by D.",
+  "Bright fringe ke liye delta equals n lambda rakhne par y n equals n lambda D by d aata hai.",
+  "Dark fringe ke liye delta equals n plus half times lambda rakhne par y n equals n plus half times lambda D by d.",
+  "Lagatar do bright ya do dark fringes ke beech ki distance, yaani fringe width, beta equals lambda D by d hoti hai. Ye sabhi fringes ke liye ek samaan hai, yaani fringes equal distance par banti hain."
+ ],
+ "ydse_pattern": [
+  "Screen par intensity badalti rehti hai, aur bright aur dark fringes baari-baari se banti hain.",
+  "Do lagatar bright fringes ke beech ki distance hi fringe width beta hai, aur beta equals lambda D by d.",
+  "Ab dekhiye ye kin cheezon par depend karta hai. Agar wavelength badhayein, jaise blue ki jagah red light lein, toh fringes wide ho jaati hain.",
+  "Aur blue light lein, toh fringes narrow ho jaati hain.",
+  "Agar slits ke beech ki distance d double kar dein, toh fringe width aadhi reh jaati hai. Isiliye slits ko bahut paas-paas rakhna padta hai, taaki fringes aankh se dikhein.",
+  "Aur screen ki distance D double karne par fringe width bhi double ho jaati hai. Yaani beta, lambda aur D ke directly proportional aur d ke inversely proportional hai."
+ ],
+ "ydse_extra": [
+  "Ab kuch bahut zaroori baatein, jo board mein theory questions ke roop mein aati hain.",
+  "Pehli, angular fringe width. Beta by D equals lambda by d. Ye D par depend nahi karti.",
+  "Doosri, agar poora set-up water mein dubo dein, toh wavelength lambda by mu ho jaati hai, isliye fringe width bhi ghatkar beta by mu reh jaati hai.",
+  "Teesri, agar white light use karein, toh center par saare colours constructively milte hain, isliye central fringe white hoti hai. Iske dono taraf coloured fringes banti hain, jinmein violet sabse paas aur red sabse door hota hai.",
+  "Aur chauthi, agar ek slit ko dhak dein, toh interference wali fringes gayab ho jaati hain aur bas ek wide blurry pattern dikhta hai."
+ ],
+ "ydse_num": [
+  "Ab numerical. Pehla: lambda six hundred nanometer, d one millimeter, D one meter. Fringe width aur tenth bright fringe ki position nikaliye.",
+  "Beta equals lambda D by d. Values rakhne par six times ten to the power minus four meter, yaani zero point six millimeter. Tenth bright fringe center se ten times beta, yaani six millimeter door hogi.",
+  "Doosra: ab yahi set-up water mein dubo dete hain, jiska refractive index four by three hai. Nayi fringe width kya hogi?",
+  "Beta prime equals beta by mu, yaani zero point six times three by four, jo zero point four five millimeter aata hai.",
+  "Teesra: fringe width three millimeter, d zero point two millimeter, D one meter hai. Wavelength nikaliye.",
+  "Lambda equals beta times d by D, yaani six times ten to the power minus seven meter, yaani six hundred nanometer. Har baar units ko meter mein badalna na bhoolein."
+ ],
+ "diffraction": [
+  "Ab diffraction. Jab light kisi narrow slit se guzarti hai, toh wo seedha na jaakar geometrical shadow ke andar bhi mudkar phail jaati hai. Yahi diffraction hai.",
+  "Huygens' principle se samjhiye: slit ke har point se wavelets nikalti hain, aur screen par ye sab aapas mein interference karti hain.",
+  "Screen par pehla dark spot tab banta hai jab slit ke dono aadhe hisson se aane wali waves mein lambda by two ka path difference ho. Tab har pair cancel ho jaati hai. Iski condition hai a sine theta equals lambda.",
+  "Baaki dark spots a sine theta equals n lambda par bante hain, jahan n one, two, three aadi hai.",
+  "Intensity ka graph dekhiye. Beech mein ek wide, bahut bright central maximum hai, aur dono taraf bahut weak secondary maxima. Pehla secondary maximum central maximum ka sirf lagbhag five percent hota hai.",
+  "Central maximum ki angular width two lambda by a hai, aur screen par linear width two lambda D by a.",
+  "Ab dhyan dijiye: agar slit width a kam karein, toh central maximum wide ho jaata hai. Yaani slit jitni narrow, light utni zyada phailti hai. Diffraction tabhi saaf dikhta hai jab a, lambda ke aaspaas ho."
+ ],
+ "diff_eq": [
+  "Main formulas ek baar phir dekh lete hain. Minima a sine theta equals n lambda par, jahan n plus minus one, two, three.",
+  "Central maximum ki angular half width lambda by a, aur poori linear width two lambda D by a hoti hai. Dhyan rakhiye, central maximum baaki sab se double wide hota hai.",
+  "Ek numerical: slit width zero point two millimeter, lambda six hundred nanometer aur D one meter hai. Central maximum ki width nikaliye.",
+  "Two lambda D by a equals two times six hundred times ten to the power minus nine by zero point two times ten to the power minus three, yaani six millimeter. Agar slit aadhi kar dein, toh ye twelve millimeter ho jaayegi."
+ ],
+ "compare": [
+  "Ab interference aur diffraction ki comparison, jo board mein three marks ka popular question hai.",
+  "Interference mein do coherent slits ki waves milti hain, jabki diffraction mein ek hi slit ke alag-alag hisson ki wavelets.",
+  "Interference mein saari fringes equal width ki hoti hain, aur diffraction mein central maximum sabse wide hota hai.",
+  "Interference mein bright fringes ki intensity lagbhag barabar rehti hai, lekin diffraction mein center se door jaane par intensity tezi se ghatti hai.",
+  "Aur dark fringes ki conditions bhi alag hain: ek mein path difference n plus half times lambda, doosre mein a sine theta equals n lambda.",
+  "Interference mein bahut saari fringes dikhti hain, aur diffraction mein thodi si, jinki brightness tezi se ghatti jaati hai."
+ ],
+ "board_tips": [
+  "Ab exam ki taiyari ke kuch tips. Sabse zyada poochhe jaane wale questions ye hain.",
+  "Ek: displacement current ki zaroorat kyon padi, aur Ampere Maxwell law likhiye.",
+  "Do: EM waves ki properties, aur spectrum ke har part ke uses.",
+  "Teen: Huygens' principle se reflection ya refraction ka proof, jisme saaf aur sahi diagram banana bahut zaroori hai.",
+  "Chaar: fringe width ka formula aur use badalne wali baatein. Paanch: interference aur diffraction mein difference, aur central maximum ki width.",
+  "Numerical mein hamesha diagram banaiye, formula likhiye, units ko SI mein badaliye, aur phir values rakhiye. Isse steps ke marks pakke milte hain."
+ ],
+ "final": [
+  "Chaliye, poore lecture ka summary ek nazar mein dekhte hain.",
+  "Displacement current badalte electric flux se banta hai, aur EM wave transverse hai jiski speed one by root mu naught epsilon naught hai.",
+  "Spectrum ka order: radio, microwave, infrared, visible light, ultraviolet, X-ray aur gamma.",
+  "Huygens' principle se reflection mein i equals r, aur refraction mein sine i by sine r equals v one by v two.",
+  "Interference mein intensity ka formula yaad rakhiye, bright fringe par delta equals n lambda, aur dark par n plus half times lambda.",
+  "Young's experiment mein fringe width beta equals lambda D by d, aur medium mein beta by mu.",
+  "Aur single slit diffraction mein dark spots a sine theta equals n lambda par, central width two lambda D by a."
+ ],
+ "outro": [
+  "Yahin par hamara lecture poora hota hai. Aapne electromagnetic waves aur wave optics ka poora syllabus dekh liya.",
+  "Ek baar poore diagrams aur proofs khud banakar dekhiye, aur phir pichhle saalon ke questions solve kijiye. Aapko board exam ke liye bahut-bahut all the best!"
+ ]
+}

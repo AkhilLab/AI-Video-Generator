@@ -1,0 +1,80 @@
+{
+ "wo_intro": [
+  "Ab chapter ten, yaani wave optics. Ab tak ray optics mein humne maana tha ki light straight line mein chalti hai, aur isse lens aur mirror ki saari baatein samajh aa gayi.",
+  "Lekin ray optics interference, diffraction aur soap bubble ke colours ko nahi samjha sakta. Inke liye light ko wave maanna padta hai.",
+  "Visible light ki wavelength four hundred se seven hundred nanometre hoti hai. Jab slit ya obstacle ka size wavelength ke aaspaas hota hai, tabhi wave wala behaviour saaf dikhta hai.",
+  "Huygens ne wave theory di, Young ne experiment se interference dikhaya, aur Maxwell ne bataya ki light ek electromagnetic wave hai."
+ ],
+ "wavefront": [
+  "Sabse pehle wavefront. Kisi medium mein jin saare points par wave ka phase ek jaisa ho, unhe jodne wali surface ko wavefront kehte hain.",
+  "Agar light ka source ek point hai, toh wavefronts spherical hote hain. Ye har direction mein barabar speed se phailte hain.",
+  "Agar source bahut door ho, toh uska chhota sa hissa hamein seedha, yaani plane wavefront lagta hai. Jaise sooraj ki rays.",
+  "Aur agar source ek patli lambi slit ho, toh wavefronts cylindrical bante hain.",
+  "Ek rule hamesha yaad rakhiye: ray hamesha wavefront ke perpendicular hoti hai, aur wavefront ke aage badhne ki direction ray se tay hoti hai."
+ ],
+ "huygens": [
+  "Huygens principle batata hai ki wavefront aage kaise badhta hai. Iske according, wavefront ka har point ek naye source ki tarah kaam karta hai, jisse secondary wavelets nikalti hain.",
+  "Ye wavelets medium mein usi speed se phailti hain jis speed se original wave chal rahi thi. t time baad har wavelet ka radius v times t hota hai.",
+  "Ab in saari wavelets ko aage ki taraf se chhune wali surface, yaani unka envelope, t time baad ka naya wavefront hota hai.",
+  "Aapke mind mein question aa sakta hai ki peeche ki taraf bhi toh wavelets banti hain. Unhe hum nahi ginte, kyunki peeche ki taraf wavelets ka amplitude zero maana jaata hai. Isliye koi backward wave nahi banti."
+ ],
+ "reflection": [
+  "Ab Huygens principle se law of reflection prove karte hain. Ye board exam mein five marks ka question ban sakta hai.",
+  "Maan lijiye plane wavefront A B mirror par tirchha aa raha hai. Pehle A mirror ko chhuta hai, aur point B ko mirror tak pahunchne ke liye distance B C tay karni hai.",
+  "Jitne time mein B se chalkar wave C par pahunchti hai, utne hi time mein A se nikli wavelet bhi aage badhti hai. Speed wahi hai, isliye uska radius A E barabar B C hoga.",
+  "Ab C se is wavelet par tangent kheenchiye. Yahi reflected wavefront C E hai.",
+  "Ab triangle A B C aur triangle A E C dekhiye. Dono mein angle B aur angle E right angle hain, hypotenuse A C common hai, aur B C barabar A E hai.",
+  "Isliye dono triangles congruent hain, aur angle B A C barabar angle E C A hota hai. Yaani angle of incidence i barabar angle of reflection r. Law prove ho gaya."
+ ],
+ "refl_proof": [
+  "Ise exam mein likhne ka order aise rakhiye. Pehla: B se C tak jaane mein laga time tau hai, toh B C barabar v tau.",
+  "Doosra: usi time mein A se nikli wavelet ka radius A E barabar v tau hai, isliye A E barabar B C.",
+  "Teesra: dono triangles mein right angle, common hypotenuse aur equal side hai, yaani R H S congruence.",
+  "Chautha: isliye angle of incidence barabar angle of reflection, aur incident ray, reflected ray aur normal ek hi plane mein hote hain."
+ ],
+ "refraction": [
+  "Ab refraction. Jab light air se glass mein jaati hai, toh uski speed kam ho jaati hai. Frequency wahi rehti hai, isliye wavelength bhi kam ho jaati hai. Picture mein dekhiye, glass mein waves paas-paas aa jaati hain aur direction mud jaati hai.",
+  "Ab yahi baat Huygens principle se prove karte hain. Wavefront A B surface par tirchha aata hai. A pehle surface ko chhuta hai, aur B ko C tak pahunchne mein time tau lagta hai, yaani B C barabar v one times tau.",
+  "Isi time mein A se nikli wavelet glass ke andar kam speed se chalti hai, isliye uska radius A E barabar v two times tau hoga, jo chhota hai.",
+  "C se is wavelet par tangent kheenchne par refracted wavefront C E milta hai. Ab angle i aur r dekhiye.",
+  "Triangle A B C mein sine i barabar B C by A C, aur triangle A E C mein sine r barabar A E by A C. Dono ko divide karne par sine i by sine r barabar v one by v two, jo refractive index n hai. Yahi Snell's law hai."
+ ],
+ "refr_text": [
+  "Results yaad rakhiye. Sine i by sine r barabar v one by v two, jo n two one ya n two by n one ke barabar hai. Isi ko n one sine i barabar n two sine r bhi likhte hain.",
+  "Doosra, refraction mein frequency kabhi nahi badalti. Speed aur wavelength dono ek hi ratio mein badalte hain.",
+  "Denser medium mein speed aur wavelength dono ghatte hain, aur ray normal ki taraf mud jaati hai.",
+  "Example: air mein six hundred nanometre ki light n barabar one point five wale glass mein jaati hai. Speed three times ten to the power eight by one point five, yaani two times ten to the power eight metre per second reh jaati hai, wavelength four hundred nanometre ho jaati hai, aur frequency five times ten to the power fourteen hertz wahi rehti hai."
+ ],
+ "wf_devices": [
+  "Wavefront se ye bhi samajh aata hai ki lens aur mirror kaise kaam karte hain. Convex lens ka beech ka hissa mota hota hai, isliye wahan se guzarne mein wave ko zyada der lagti hai.",
+  "Result ye ki plane wavefront, converging spherical wavefront ban jaata hai, jo focus par milta hai. Concave mirror bhi yahi karta hai.",
+  "Prism mein mota base wave ko zyada rokta hai, isliye wavefront tilt ho jaata hai aur light mud jaati hai. Concave lens ulta kaam karke diverging wavefront banata hai."
+ ],
+ "superposition": [
+  "Ab do waves ek hi jagah milti hain toh kya hota hai, ye dekhte hain. Ise principle of superposition kehte hain: resultant displacement, alag-alag displacements ka vector sum hota hai.",
+  "Agar dono waves ek hi phase mein hain, yaani phase difference zero hai, toh crest crest se milta hai aur resultant amplitude double ho jaata hai. Ye constructive interference hai.",
+  "Agar phase difference pi hai, toh ek ka crest doosri ke trough se milta hai, aur resultant amplitude zero ho jaata hai. Ye destructive interference hai.",
+  "Beech ke phase difference par amplitude beech ka aata hai. Iska formula hai two A cos phi by two."
+ ],
+ "coherent": [
+  "Ab aata hai ek bahut zaroori topic: coherent sources. Do sources coherent tab kehlate hain jab unke beech ka phase difference time ke saath constant rahe.",
+  "Aise sources ke liye resultant intensity hai, I one plus I two plus two root I one I two cos phi. Aakhri term interference term hai.",
+  "Isse maximum intensity root I one plus root I two ka whole square aati hai, aur minimum intensity root I one minus root I two ka whole square.",
+  "Agar dono ki intensity barabar I naught ho, toh I equals four I naught cos square phi by two ho jaati hai. Zyadatar numerical isi par aate hain.",
+  "Iske ulta, alag-alag bulbs se nikli light incoherent hoti hai, kyunki atoms ke emission ka phase lagbhag ten to the power minus ten second mein badal jaata hai. Isliye intensities bas jud jaati hain, aur koi fringe nahi dikhti."
+ ],
+ "interf_cond": [
+  "Paani ki surface par ek source se waves ek jaisi phailti hain.",
+  "Lekin do coherent sources hon, toh kai jagah waves bahut oonchi ho jaati hain, aur kai jagah bilkul shaant. Ye pattern time ke saath stable bana rehta hai.",
+  "Yellow lines par path difference lambda ka integer multiple hai, yaani delta equals n lambda, phase difference two n pi, aur wahan constructive interference hota hai.",
+  "Blue lines par path difference half lambda ka odd multiple hai, yaani delta equals n plus half times lambda, phase difference two n plus one times pi, aur wahan destructive interference hota hai."
+ ],
+ "interf_num": [
+  "Do numericals dekhte hain. Pehla: do coherent sources ki intensities ka ratio nine is to one hai. Maximum aur minimum intensity ka ratio nikaliye.",
+  "Intensity amplitude ke square ke proportional hoti hai, isliye amplitudes ka ratio root nine, yaani three is to one. Ab I max by I min barabar three plus one ka square by three minus one ka square, yaani sixteen by four.",
+  "Answer hai four is to one.",
+  "Doosra: do slits se har ek ki intensity I naught hai. Jahan path difference lambda by three hai, wahan intensity kya hogi?",
+  "Phase difference barabar two pi by lambda times lambda by three, yaani two pi by three. I barabar four I naught cos square pi by three. Cos sixty degree half hai, toh square one fourth, aur intensity seedhe I naught aa jaati hai.",
+  "Ye chhota question board mein kai baar aa chuka hai, isliye formula four I naught cos square phi by two pakka yaad rakhiye."
+ ]
+}

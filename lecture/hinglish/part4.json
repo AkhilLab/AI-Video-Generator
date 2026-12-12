@@ -1,0 +1,151 @@
+{
+ "prac_intro": [
+  "Ab tak humne saari theory samajh li. Lekin board exam mein achhe marks tabhi aate hain jab aap questions solve karne ki practice karte hain. Isliye ab hum ek practice session karenge.",
+  "Pehle chapter eight, yaani electromagnetic waves ke numerical aur theory questions dekhenge.",
+  "Phir chapter ten, yaani wave optics ke questions: refraction, interference, Young's experiment aur diffraction.",
+  "Aakhir mein hum saare formulas ki ek formula sheet banayenge, aur ek rapid fire round karenge. Pen aur copy paas rakhiye, aur har numerical ko pehle khud solve karne ki koshish kijiye."
+ ],
+ "em_num2": [
+  "First question. Vacuum mein ek electromagnetic wave ke electric field ki amplitude E naught sixty volt per meter hai. Magnetic field ki amplitude find kijiye.",
+  "Hum jaante hain ki E naught by B naught equals c hota hai. Isliye B naught equals sixty by three into ten raised to power eight, yaani two into ten raised to power minus seven tesla.",
+  "Second question. Visible light ki frequency five into ten raised to power fourteen hertz hai. Uski wavelength kya hogi?",
+  "Lambda equals c by nu, yaani three into ten raised to power eight by five into ten raised to power fourteen. Yeh six into ten raised to power minus seven meter, yaani six hundred nanometer aata hai. Yeh orange colour ki light hai.",
+  "Third question. Ek radio wave ki wavelength three hundred meter hai. Uski frequency find kijiye.",
+  "Nu equals c by lambda equals three into ten raised to power eight by three hundred, yaani ten raised to power six hertz, yaani one megahertz. Yeh medium wave radio band mein aata hai.",
+  "Fourth question. Ek capacitor charge ho raha hai aur wires mein conduction current two ampere hai. Plates ke beech ke khali space mein displacement current kitna hoga?",
+  "Answer hai two ampere. Kyunki total current hamesha continuous hota hai, isliye plates ke beech displacement current utna hi hota hai jitna wires mein conduction current."
+ ],
+ "em_theory_qa": [
+  "Ab kuch theory questions, jo board mein two ya three marks ke liye puchhe jaate hain.",
+  "First question: electromagnetic waves ko chalne ke liye medium ki zaroorat kyon nahi hoti?",
+  "Answer: changing electric field magnetic field paida karta hai, aur changing magnetic field electric field paida karta hai. Is tarah dono ek doosre ko sustain karte hain. Yahan kisi particle ke vibration ki zaroorat hi nahi hai.",
+  "Second question: vacuum aur medium mein in waves ki speed kitni hoti hai?",
+  "Vacuum mein speed c equals one by square root of mu naught epsilon naught hoti hai, jo three into ten raised to power eight meter per second hai. Medium mein speed v equals one by square root of mu epsilon, yaani c by n ho jaati hai.",
+  "Third question: electric field, magnetic field aur wave ki direction ka aapas mein kya relation hai?",
+  "Teeno ek doosre ke perpendicular hote hain. E cross B ki direction mein wave aage badhti hai. Aur E tatha B hamesha ek hi phase mein hote hain, yaani dono ek saath maximum aur ek saath zero hote hain."
+ ],
+ "spectrum_qa": [
+  "Ab dekhte hain ki kaun si wave kis kaam aati hai. Yeh bhi board ka bahut favourite question hai.",
+  "Radar, mobile phone aur microwave oven mein microwaves use hoti hain. Radar mein inki chhoti wavelength se direction ka pata chalta hai.",
+  "TV ka remote, night vision devices aur greenhouse effect infrared rays se jude hain. Earth ki surface se nikli infrared rays atmosphere mein phans jaati hain.",
+  "Water purifier aur instruments ko sterilise karne mein ultraviolet rays kaam aati hain. Yaad rakhiye ki Sun ki zyadatar harmful ultraviolet rays ko ozone layer absorb kar leti hai.",
+  "Bone fracture ki jaanch aur airport par baggage check X-rays se hoti hai.",
+  "Cancer ke treatment aur nuclear processes mein gamma rays milti hain. Inki energy sabse zyada hoti hai.",
+  "Radio aur TV broadcasting radio waves se hoti hai.",
+  "Aur order yaad rakhiye. Frequency ke badhte order mein: radio, microwave, infrared, visible, ultraviolet, X-rays, gamma rays. Vacuum mein in sabki speed same hai."
+ ],
+ "em_mistakes": [
+  "Chapter eight mein students kuch galtiyan baar-baar karte hain.",
+  "Pehli galti: B naught equals c into E naught likh dena. Sahi relation hai E naught equals c into B naught. Kyunki E ki value hamesha bahut badi aati hai.",
+  "Doosri galti: yeh kehna ki electromagnetic waves longitudinal hain ya unhe medium chahiye. Yeh transverse waves hain aur vacuum mein bhi chalti hain.",
+  "Teesri galti: yeh likhna ki displacement current charges ke moving hone se banta hai. Nahi, yeh changing electric flux se banta hai.",
+  "Chauthi galti: units mein chook. Nanometer ko meter mein badalne ke liye ten raised to power minus nine se multiply kijiye, aur megahertz ke liye ten raised to power six.",
+  "Aur paanchvi galti: yeh bhool jaana ki vacuum mein saari electromagnetic waves ki speed same hoti hai, chahe unki frequency kuch bhi ho."
+ ],
+ "wave_qa": [
+  "Ab Huygens principle aur refraction ke kuch theory questions.",
+  "First question: point source, bahut door ke source aur line source se nikalne wale wavefronts kis shape ke hote hain?",
+  "Point source se spherical, line source se cylindrical, aur bahut door ke source se plane, kyunki ek bahut bade sphere ka chhota sa hissa lagbhag flat dikhta hai.",
+  "Second question: reflection aur refraction mein kya-kya change hota hai?",
+  "Reflection mein speed, wavelength aur frequency teeno wahi rehte hain. Refraction mein frequency nahi badalti, kyunki woh source decide karta hai, lekin speed aur wavelength change ho jaati hain.",
+  "Third question: Newton ki particle theory kya kehti thi, aur debate kaise solve hua?",
+  "Particle theory ke according denser medium mein light ki speed zyada honi chahiye thi. Lekin Foucault ke experiment ne dikhaya ki water mein light ki speed air se kam hai. Is tarah wave theory sahi saabit hui."
+ ],
+ "refr_num": [
+  "Ab refraction ke kuch numerical. Pehla: glass ka refractive index one point five hai. Usmein light ki speed find kijiye.",
+  "Speed v equals c by n, yaani three into ten raised to power eight by one point five. Answer hai two into ten raised to power eight meter per second.",
+  "Doosra: air mein six hundred nanometer wavelength ki light glass mein jaati hai. Glass mein uski wavelength aur frequency kya hogi?",
+  "Wavelength lambda prime equals lambda by n, yaani six hundred by one point five, yaani four hundred nanometer. Frequency five into ten raised to power fourteen hertz hi rehti hai, kyunki frequency medium badalne se nahi badalti.",
+  "Teesra: angle of incidence forty five degree hai aur medium ka refractive index square root of two hai. Angle of refraction nikaliye.",
+  "Snell's law se sine r equals sine forty five by square root of two. Sine forty five hai one by square root of two, isliye sine r equals half. Isliye r equals thirty degree. Dhyaan dijiye ki denser medium mein ray normal ki taraf mudti hai, isliye r chhota aaya."
+ ],
+ "interf_qa": [
+  "Ab interference ke theory questions. Pehla: do alag-alag bulbs rakhne par interference ki fringes kyon nahi dikhti?",
+  "Kyunki woh coherent nahi hain. Unke beech ka phase difference bahut tezi se aur random tareeke se badalta rehta hai, isliye intensities bas add ho jaati hain.",
+  "Doosra: sustained interference ke liye kaun si conditions chahiye?",
+  "Sources coherent hon, unki frequency same ho, amplitudes lagbhag equal hon, slits ke beech ki distance d chhoti ho aur screen bahut door, yaani D bada ho.",
+  "Teesra: kya dark fringes par energy destroy ho jaati hai?",
+  "Nahi. Energy destroy nahi hoti, bas screen par dobara redistribute ho jaati hai. Average intensity two I naught rehti hai, jo I naught plus I naught ke barabar hai. Conservation of energy bana rehta hai.",
+  "Chautha: agar dono sources ki intensity alag ho, toh kya dark fringe poori tarah dark hogi?",
+  "Nahi. Tab minimum intensity square root of I one minus square root of I two ka square hogi, jo zero nahi hai. Isliye fringes ka contrast ghat jaata hai."
+ ],
+ "ydse_num2": [
+  "Ab Young's experiment ke kuch aur numerical. Pehla: wavelength five hundred nanometer, d half millimeter aur D two meter hai. Fringe width find kijiye.",
+  "Beta equals lambda D by d, yaani five hundred into ten raised to power minus nine into two, by half into ten raised to power minus three. Answer two into ten raised to power minus three meter, yaani two millimeter.",
+  "Doosra: usi set-up mein centre se third dark fringe kitni door hogi?",
+  "Dark fringe ki position n plus half into beta hoti hai. Pehli dark fringe ke liye n equals zero hota hai, isliye teesri ke liye n equals two hai. Toh y equals dhaai into two, yaani five millimeter.",
+  "Teesra: d one millimeter, D dedh meter aur beta zero point nine millimeter hai. Wavelength nikaliye.",
+  "Lambda equals beta into d by D. Values rakhne par six into ten raised to power minus seven meter, yaani six hundred nanometer.",
+  "Chautha: kisi point par path difference dedh micrometer hai aur wavelength five hundred nanometer hai. Wahan bright fringe hai ya dark?",
+  "Path difference ko wavelength se divide kijiye. Fifteen hundred nanometer by five hundred equals three, jo whole number hai. Isliye wahan third order ki bright fringe banegi."
+ ],
+ "ydse_qa": [
+  "Ab Young's experiment se jude theory questions. Pehla: central fringe hamesha bright kyon hoti hai?",
+  "Kyunki centre par dono slits se distance barabar hoti hai, isliye path difference zero hai aur dono waves ek hi phase mein milti hain.",
+  "Doosra: agar ek slit ke aage patli transparent sheet rakh dein, jiski thickness t aur refractive index mu hai, toh kya hoga?",
+  "Poora pattern usi slit ki taraf khisak jaata hai, jiske aage sheet rakhi hai. Shift mu minus one into t into D by d hota hai. Lekin fringe width wahi rehti hai.",
+  "Teesra: agar source wali slit S ko wide kar dein toh?",
+  "Tab uske har hisse se apna alag pattern banta hai aur woh aapas mein upar neeche khisak kar mil jaate hain, isliye fringes blur hokar mit jaati hain.",
+  "Chautha: agar screen ko door le jaayein toh?",
+  "D badhega, isliye beta bhi badhega, yaani fringes aur failengi, lekin blur bhi hoti jaayengi."
+ ],
+ "diff_num": [
+  "Ab single slit diffraction ke numerical. Pehla: slit ki width zero point two millimeter, D one meter aur wavelength six hundred nanometer hai. Central maximum ki width nikaliye.",
+  "Width equals two lambda D by a. Values rakhne par six into ten raised to power minus three meter, yaani six millimeter.",
+  "Doosra: usi slit ke liye first minimum ki direction kya hogi?",
+  "First minimum ke liye a sine theta equals lambda hai. Small angle hone se theta equals lambda by a, yaani three into ten raised to power minus three radian.",
+  "Teesra: agar slit ki width half kar dein toh central maximum ka kya hoga?",
+  "Width a ke inversely proportional hai, isliye double ho jaayegi. Yaad rakhiye, slit jitni narrow, diffraction utna zyada.",
+  "Chautha: zero point three millimeter ki slit aur one meter ki distance par central maximum ki width four millimeter hai. Wavelength find kijiye.",
+  "Formula ko ulatne par lambda equals width into a by two D aata hai. Yaani four into zero point three by two, jisse six into ten raised to power minus seven meter, yaani six hundred nanometer milta hai."
+ ],
+ "diff_qa": [
+  "Ab diffraction ke theory questions. Pehla: central maximum sabse bright aur sabse wide kyon hota hai?",
+  "Kyunki centre par slit ke saare points se aayi wavelets ek hi phase mein pahunchti hain. Iski width two lambda D by a hoti hai, jo baaki maxima ki width se double hai.",
+  "Doosra: rozmarra ki zindagi mein humein light ka diffraction kyon nahi dikhta?",
+  "Kyunki light ki wavelength lagbhag five into ten raised to power minus seven meter hoti hai, jo aam objects se bahut chhoti hai. Sound ki wavelength meter ke aaspaas hoti hai, isiliye sound deewar ke corner ke paar aasani se mud jaati hai.",
+  "Teesra: light seedhi line mein kab chalti hui maani jaati hai?",
+  "Jab Fresnel distance a square by lambda screen ki distance se bahut zyada ho. Tab diffraction negligible hota hai aur ray optics lagu hoti hai.",
+  "Chautha: agar wavelength badhayein toh pattern ka kya hoga?",
+  "Central maximum wide ho jaayega. Aur white light mein centre white rahega, kinaron par colours dikhenge."
+ ],
+ "long_answer": [
+  "Ab dekhiye ki ek five marks ka answer kaise likha jaaye. Maan lijiye question hai: Young's experiment mein fringe width ka formula derive kijiye.",
+  "Pehla mark clean aur labelled diagram ka hai. Isme dono slits, unki distance d, screen, distance D aur point P dikhaiye.",
+  "Doosra mark path difference ka hai. Yeh aap y d by D ke roop mein likhein, aur Pythagoras wala step zaroor dikhaiye.",
+  "Teesra mark bright fringe ki condition ka hai. Path difference equals n lambda rakhkar y n nikaliye.",
+  "Chautha mark dark fringe ki condition ka hai, jahan path difference n plus half into lambda hota hai.",
+  "Aur paanchva mark final result ka hai. Do consecutive fringes ki positions ka difference lijiye aur likhiye ki beta equals lambda D by d. Diagram aur result ko underline karna na bhooliye."
+ ],
+ "sheet8": [
+  "Ab saare formulas ki formula sheet. Pehle chapter eight.",
+  "Displacement current I D equals epsilon naught into rate of change of electric flux. Aur total current, conduction current aur displacement current ka sum hota hai.",
+  "Vacuum mein speed c equals one by square root of mu naught epsilon naught, yaani three into ten raised to power eight meter per second. Medium mein v equals c by n.",
+  "E naught by B naught equals c, aur c equals frequency into wavelength.",
+  "Energy density: electric part half epsilon naught E square aur magnetic part B square by two mu naught hota hai, aur dono equal hote hain.",
+  "Aur momentum p equals energy by c. In paanch lines mein chapter eight ka saara math aa gaya."
+ ],
+ "sheet10": [
+  "Ab chapter ten ki formula sheet.",
+  "Refractive index n equals c by v. Snell's law: sine i by sine r equals first medium ki speed by second medium ki speed. Aur medium mein wavelength lambda prime equals lambda by n.",
+  "Phase difference phi equals two pi by lambda into path difference. Aur equal intensity I naught ke liye I equals four I naught cos square phi by two.",
+  "Intensities ka ratio: I maximum by I minimum equals amplitudes ke sum ka square by amplitudes ke difference ka square. Yeh intensities ke square roots se bhi likha ja sakta hai.",
+  "Young's experiment mein path difference y d by D, fringe width lambda D by d, aur medium mein beta prime equals beta by n.",
+  "Aur single slit mein minima ke liye a sine theta equals n lambda, aur central maximum ki width two lambda D by a. Inhe do-teen baar likhkar yaad kar lijiye."
+ ],
+ "rapid": [
+  "Ab rapid fire round. Question suniye aur answer dene se pehle rukkar sochiye.",
+  "Vacuum mein electromagnetic waves ki speed kitni hai?",
+  "Three into ten raised to power eight meter per second.",
+  "Bahut door ke source se nikla wavefront kaisa hota hai?",
+  "Plane.",
+  "Young's experiment mein D ko double karne par fringe width ka kya hoga?",
+  "Woh double ho jaayegi.",
+  "Kin electromagnetic waves ki frequency sabse zyada hoti hai?",
+  "Gamma rays ki.",
+  "Refraction mein kaun si quantity nahi badalti?",
+  "Frequency.",
+  "Light ki wave nature ko kaun si do phenomena prove karti hain?",
+  "Interference aur diffraction."
+ ]
+}

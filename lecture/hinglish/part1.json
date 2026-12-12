@@ -1,0 +1,88 @@
+{
+ "intro": [
+  "Namaste bachchon! Aaj ke is lecture mein hum Class 12 ke do bahut important chapters padhenge, Electromagnetic Waves aur Wave Optics.",
+  "Yeh poora lecture CBSE board exam ko dhyan mein rakhkar banaya gaya hai, isliye har topic, har formula aur har important diagram hum yahin seekhenge."
+ ],
+ "roadmap": [
+  "Sabse pehle dekh lete hain ki aaj hum kya kya seekhne wale hain.",
+  "Pehle Electromagnetic Waves wale chapter se shuru karenge, displacement current, EM waves ki nature, unke equations aur energy.",
+  "Phir EM spectrum aur uske uses, jo board mein har saal poochhe jaate hain.",
+  "Uske baad Wave Optics, Huygens ka principle, usse reflection aur refraction ke laws ka proof, phir interference aur Young ka double slit experiment.",
+  "Aakhir mein diffraction, aur phir kuch numericals aur board exam ke liye tips."
+ ],
+ "dc_why": [
+  "Sabse pehle ek capacitor ko charge hote hue dekhte hain. Wires mein current beh raha hai aur plates par charge jama ho raha hai.",
+  "Lekin dono plates ke beech ki khaali jagah mein koi charge nahi behta, yaani wahan conduction current zero hai.",
+  "Ab wire ke charon taraf ek Ampere loop lete hain aur us par ek surface S one banate hain, jise wire kaatta hai. Ampere ke law ke according magnetic field ka line integral mu naught into I ke barabar hoga.",
+  "Ab usi loop par ek doosri surface S two lete hain, jo phoolkar dono plates ke beech se nikalti hai. Is surface se koi current nahi guzarta, toh Ampere ka law kehta hai ki integral zero hona chahiye.",
+  "Ek hi loop ke liye do alag alag jawab! Yeh toh saaf contradiction hai.",
+  "Maxwell ne ise theek kiya. Unhone kaha ki plates ke beech badalta hua electric field bhi current ki tarah hi magnetic field paida karta hai. Ise displacement current kehte hain."
+ ],
+ "dc_formula": [
+  "Displacement current ka formula hai: I d equals epsilon naught into d phi E by d t. Yaani electric flux ke badalne ki rate.",
+  "Ab Ampere ka law badalkar Ampere Maxwell law ban jaata hai, jisme conduction current aur displacement current dono judte hain.",
+  "Capacitor ki plates ke beech conduction current zero hai, isliye wahan displacement current bilkul utna hi hai jitna wires mein conduction current. Is tarah current hamesha continuous bana rehta hai.",
+  "Parallel plate capacitor ke liye flux E into A hai, toh I d equals epsilon naught A into d E by d t. Yeh formula numerical mein seedha kaam aata hai."
+ ],
+ "dc_num": [
+  "Ek numerical dekhte hain. Capacitor ki plates ka area hundred square centimeter hai aur beech ka electric field ten raised to power twelve volt per meter per second ki rate se badal raha hai. Displacement current nikaliye.",
+  "Formula hai I d equals epsilon naught A into d E by d t.",
+  "Area ko meter mein badalna na bhoolen. Hundred square centimeter yaani ten raised to power minus two square meter. Values rakhne par...",
+  "Answer aata hai lagbhag zero point zero eight five ampere, yaani kareeb ninety milliampere. Yahi board ka tareeka hai: formula, unit change karna, phir values rakhna."
+ ],
+ "em_origin": [
+  "Ab aate hain Electromagnetic Wave par. Maxwell ne bataya ki jab koi charge accelerate karta hai, toh woh oscillate karte hue electric aur magnetic field paida karta hai.",
+  "Badalta hua electric field, magnetic field paida karta hai, aur badalta hua magnetic field, electric field paida karta hai. Dono ek doosre ko chalate hue aage badhte jaate hain. Yahi Electromagnetic Wave hai.",
+  "Picture mein neela electric field hai, jo upar neeche oscillate kar raha hai.",
+  "Aur orange magnetic field hai, jo uske perpendicular oscillate karta hai.",
+  "Dono fields ek doosre ke perpendicular hain, aur dono wave ke chalne ki direction ke bhi perpendicular hain. Isiliye EM wave ek transverse wave hai. Baad mein Hertz ne experiment se inhe paida karke dikhaya."
+ ],
+ "em_props": [
+  "Ab EM wave ke properties yaad kar lete hain, jo board mein aksar poochhe jaate hain.",
+  "Pehla, yeh transverse waves hain. Electric field, magnetic field aur wave ke chalne ki direction, teeno ek doosre ke perpendicular hote hain.",
+  "Doosra, inhe chalne ke liye kisi medium ki zaroorat nahi hai. Suraj ki roshni vacuum se hokar hum tak aati hai.",
+  "Teesra, vacuum mein inki speed three into ten raised to power eight meter per second hoti hai.",
+  "Chautha, E aur B ek hi phase mein hote hain, yaani dono ek saath maximum aur ek saath zero hote hain, aur E naught by B naught equals c hota hai.",
+  "Paanchwa, wave ki frequency wahi rehti hai jo source ki hoti hai. Medium badalne par speed aur wavelength badalte hain, frequency nahi.",
+  "Chhatha, yeh energy aur momentum dono le jaati hain. Aur saatwa, yeh chargeless hoti hain, isliye electric ya magnetic field mein muddti nahi hain."
+ ],
+ "em_eq": [
+  "Agar wave x direction mein chal rahi hai, aur E y direction mein hai, toh B z direction mein hoga. Dono ke equations sine function mein likhe jaate hain.",
+  "Yahan k equals two pi by lambda hai aur omega equals two pi f hai. Inhi se c equals E naught by B naught, aur c equals f into lambda milta hai.",
+  "Maxwell ne yeh bhi dikhaya ki c equals one by root mu naught epsilon naught hota hai. Isme values rakhne par three into ten raised to power eight meter per second aata hai, jo light ki speed hai. Isi se pata chala ki light khud ek EM wave hai.",
+  "Kisi medium mein speed one by root mu epsilon hoti hai, jo c by n ke barabar hai, jahan n medium ka refractive index hai.",
+  "Hamesha yaad rakhiye ki k aur omega ke formulas board mein seedhe poochhe jaate hain."
+ ],
+ "em_energy": [
+  "EM wave energy le jaati hai. Electric field ki energy density half epsilon naught E square hoti hai, aur magnetic field ki B square by two mu naught. Yeh dono barabar hoti hain.",
+  "Ek poore cycle ka average lein, toh average energy density half epsilon naught E naught square aati hai.",
+  "Wave ki intensity, yaani energy density into c hoti hai. Yaani I equals half epsilon naught E naught square into c.",
+  "EM wave momentum bhi le jaati hai. Agar woh energy U absorb ho jaaye, toh momentum p equals U by c hota hai. Isi wajah se light pressure daalti hai."
+ ],
+ "em_num": [
+  "Ab teen chhote numericals karte hain. Pehla: vacuum mein electric field ka amplitude three volt per meter hai. Magnetic field ka amplitude nikaliye.",
+  "Bahut aasan hai. B naught equals E naught by c, yaani three by three into ten raised to power eight, jo ten raised to power minus eight tesla hota hai.",
+  "Doosra: frequency six into ten raised to power fourteen hertz hai, toh wavelength kya hogi?",
+  "Lambda equals c by f, yaani five into ten raised to power minus seven meter, yaani five hundred nanometer. Yeh green colour ki light hai.",
+  "Teesra: agar E positive y direction mein hai aur B positive z direction mein, toh wave kis direction mein chalegi?",
+  "Wave ki direction E cross B ki direction mein hoti hai. y cross z hota hai x, isliye wave positive x direction mein chalegi."
+ ],
+ "spectrum": [
+  "Ab EM spectrum. Yeh sab ek hi family ki waves hain, bas inki wavelength aur frequency alag alag hain. Left se right frequency aur energy badhti jaati hai.",
+  "Sabse pehle radio waves. Inki wavelength sabse zyada hoti hai. Inhe antenna ke oscillating circuit se paida kiya jaata hai, aur yeh radio, TV aur mobile communication mein kaam aati hain.",
+  "Microwaves ki wavelength one millimeter se ten centimeter ke beech hoti hai. Inhe klystron ya magnetron valve se banate hain. Radar aur microwave oven inhi par chalte hain.",
+  "Infrared waves garam objects se nikalti hain. Inhe heat waves bhi kehte hain. Remote control, night vision aur physiotherapy mein inka use hota hai, aur greenhouse effect mein bhi inki role hai.",
+  "Visible light ki wavelength lagbhag four hundred se seven hundred nanometer hoti hai. Yahi woh chhota sa hissa hai jise hamari aankh dekh sakti hai, aur isme violet se red tak saare colours aate hain.",
+  "Ultraviolet rays sun aur special lamps se milti hain. Inka use paani saaf karne, nakli notes pehchanne aur aankh ki LASIK surgery mein hota hai.",
+  "X-rays tab banti hain jab high speed ke electrons kisi metal target se takraate hain. Inse body ki haddiyon ki picture aur airport ki checking hoti hai.",
+  "Gamma rays radioactive nuclei se nikalti hain. Inki wavelength sabse kam aur energy sabse zyada hoti hai. Cancer ke treatment aur food ko sterilize karne mein inka use hota hai.",
+  "Ek baat yaad rakhiye, yeh saari waves vacuum mein ek hi speed, yaani three into ten raised to power eight meter per second, se chalti hain. Bas c equals f into lambda ke hisaab se frequency aur wavelength badalti hai."
+ ],
+ "em_recap": [
+  "Chapter eight ka summary: displacement current badalte electric flux se banta hai, aur total current conduction aur displacement current ka sum hai.",
+  "EM wave transverse hai, aur c equals E naught by B naught equals one by root mu naught epsilon naught.",
+  "Intensity aur momentum ke formulas yaad rakhiye.",
+  "Spectrum mein har band ka order, source aur ek use zaroor ready rakhein.",
+  "Aur board mein sabse zyada poochha jaane wala question hai: displacement current ki zaroorat kyon padi? Iska answer humne shuruaat mein capacitor wali picture se samjha tha."
+ ]
+}

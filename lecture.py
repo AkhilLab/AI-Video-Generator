@@ -41,7 +41,60 @@ def split_sentences(text, maxlen=135):
     return out
 
 
-def build(script: dict, engine, voice, speed, work: Path):
+
+def load_seg_audio(audio_dir: Path, sid: str, idx: int):
+    """Find <audio_dir>/*<id>.* (mp3/wav/m4a...), decode to mono SR, trim edge silence."""
+    cands = [p for p in sorted(audio_dir.iterdir()) if p.is_file() and p.suffix.lower() in (".mp3", ".wav", ".m4a", ".ogg", ".flac")
+             and re.sub(r"^\d+[_-]", "", p.stem).lower() == sid.lower()]
+    if not cands:
+        cands = [p for p in sorted(audio_dir.iterdir()) if p.suffix.lower() in (".mp3", ".wav", ".m4a", ".ogg", ".flac") and p.stem.lower().endswith(sid.lower())]
+    if not cands: raise SystemExit(f"missing audio for segment '{sid}' in {audio_dir} (expected e.g. {idx:02d}_{sid}.mp3)")
+    tmp = Path("/tmp") / f"_seg_{sid}.wav"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(cands[0]), "-ac", "1", "-ar", str(SR), str(tmp)], check=True)
+    x, _ = sf.read(tmp, dtype="float32"); tmp.unlink(missing_ok=True)
+    env = np.abs(x); thr = 0.01 * (env.max() or 1)
+    nz = np.where(env > thr)[0]
+    if len(nz): x = x[max(0, nz[0] - int(0.05 * SR)): nz[-1] + int(0.15 * SR)]
+    return x
+
+
+def sentence_pieces(text):
+    parts = [p.strip() for p in re.split(r"(?<=[.?!])\s+", text.strip()) if p.strip()]
+    out = []
+    for p in parts:   # very long sentence: split at commas
+        if len(p) > 135:
+            cur = ""
+            for w in re.split(r"(?<=,)\s+", p):
+                if cur and len(cur) + len(w) > 120: out.append(cur); cur = w
+                else: cur = (cur + " " + w).strip()
+            if cur: out.append(cur)
+        else: out.append(p)
+    return out or [text]
+
+
+def time_pieces(x, pieces):
+    """Split a segment's audio timeline into pieces proportionally to characters, snapped to nearby pauses."""
+    n = len(x) / SR; w = np.array([max(len(p), 8) for p in pieces], float); cum = np.cumsum(w) / w.sum() * n
+    hop = int(0.02 * SR); env = np.array([np.abs(x[i:i + hop]).mean() for i in range(0, len(x) - hop, hop)])
+    quiet = env < 0.06 * (env.max() or 1)
+    bounds = [0.0]
+    for c in cum[:-1]:
+        best, bd = c, 1e9
+        i0, i1 = int(max(0, (c - 1.2) / 0.02)), int(min(len(quiet), (c + 1.2) / 0.02))
+        run = None
+        for i in range(i0, i1 + 1):
+            if i < len(quiet) and quiet[i]:
+                run = i if run is None else run
+            else:
+                if run is not None and i - run >= 6:     # >=120 ms pause
+                    mid = (run + i) / 2 * 0.02
+                    if abs(mid - c) < bd: best, bd = mid, abs(mid - c)
+                run = None
+        bounds.append(max(best, bounds[-1] + 0.3))
+    bounds.append(n)
+    return bounds
+
+def build(script: dict, engine, voice, speed, work: Path, audio_dir=None):
     cache = work / "cache"; cache.mkdir(parents=True, exist_ok=True)
     LEAD_SEG, GAP_LINE, TAIL = 0.45, 0.30, 0.35
     t = 0.0; segs = []; chunks = []; nlines = 0
@@ -49,6 +102,18 @@ def build(script: dict, engine, voice, speed, work: Path):
         s0 = t; t += LEAD_SEG
         lines = []
         li = 0
+        if audio_dir:
+            x = load_seg_audio(Path(audio_dir), seg["id"], si + 1)
+            flat = [(ln, p) for ln in seg["lines"] for p in sentence_pieces(ln.get("hinglish") or ln["say"])]
+            b = time_pieces(x, [p for _, p in flat])
+            for k, (ln, p) in enumerate(flat):
+                a, e = t + b[k], t + b[k + 1]
+                lines.append({"say": p, "start": a, "speechStart": a, "speechEnd": e, "end": e + 0.15,
+                              "show": ln["show"] if "show" in ln else li + 1, **({"anim": ln["anim"]} if "anim" in ln else {})})
+                nlines += 1
+            lines[0]["start"] = s0 + LEAD_SEG * 0.5
+            chunks.append((int(t * SR), x)); t += len(x) / SR
+            seg = {**seg, "lines": []}
         for ln in seg["lines"]:
             for part in split_sentences(ln["say"]):
                 x, words = synth_cached(part, engine, voice, speed, cache)
@@ -129,17 +194,18 @@ def main():
     ap.add_argument("--jobs", type=int, default=2); ap.add_argument("--chunk", type=int, default=300)
     ap.add_argument("--audio-only", action="store_true", help="only synthesize voice + timeline (to measure the duration)")
     ap.add_argument("--only", help="comma list of segment ids to include (quick preview)")
+    ap.add_argument("--audio-dir", help="folder with your own per-segment voice files (e.g. from ElevenLabs), named <NN>_<segment id>.mp3")
     ap.add_argument("--out", default=str(ROOT / "output"))
     a = ap.parse_args()
     for t in ("ffmpeg", "ffprobe", "node"): need(t)
     script = json.loads(Path(a.script).read_text())
     if a.only: keep = set(a.only.split(",")); script["segments"] = [s for s in script["segments"] if s.get("id") in keep]
-    name = Path(a.script).stem + ("_preview" if a.only else "")
+    name = Path(a.script).stem + ("_eleven" if a.audio_dir else "") + ("_preview" if a.only else "")
     work = ROOT / "work" / name; work.mkdir(parents=True, exist_ok=True)
     tts.LANG = script.get("lang", "en-us")
     t0 = time.time()
     print(f"[1/4] narration ({a.tts}, lang={tts.LANG}, speed {a.speed})...")
-    tl, nlines = build(script, a.tts, a.voice, a.speed, work)
+    tl, nlines = build(script, a.tts, a.voice, a.speed, work, a.audio_dir)
     print(f"      {nlines} lines, total {tl['total'] / 60:.1f} min  ({time.time() - t0:.0f}s)")
     if a.audio_only: return
     print(f"[2/4] rendering {tl['total'] / 60:.1f} min of video in chunks with {a.jobs} workers...")
