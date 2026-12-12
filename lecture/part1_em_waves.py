@@ -1,7 +1,7 @@
 from dsl import L, seg, CH8
 
 SEGS = [
-seg("intro", "title", {"title": "Electromagnetic Waves<br>+ Wave Optics", "subtitle": "CBSE Class 12 Physics · Complete Board Lecture"}, [
+seg("intro", "title", {"title": "Electromagnetic Waves + Wave Optics", "subtitle": "CBSE Class 12 Physics · Complete Board Lecture"}, [
     L("नमस्ते बच्चों! आज के इस लेक्चर में हम बारहवीं कक्षा के दो बहुत ज़रूरी चैप्टर पढ़ेंगे — इलेक्ट्रोमैग्नेटिक वेव्स और वेव ऑप्टिक्स।"),
     L("यह पूरा लेक्चर सीबीएसई बोर्ड परीक्षा को ध्यान में रखकर बनाया गया है, इसलिए हर टॉपिक, हर फ़ॉर्मूला और हर ज़रूरी डायग्राम हम यहीं सीखेंगे।"),
 ], chip="CBSE CLASS 12", teacher="wave"),

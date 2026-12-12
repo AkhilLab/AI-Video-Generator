@@ -87,7 +87,7 @@ function enter(i) {
     const h = $('text').scrollHeight, maxH = 515;  // shrink long slides so they never touch the subtitle band
     if (h > maxH) { const k = maxH / h; $('text').style.transformOrigin = 'top left'; $('text').style.transform = `scale(${k})`; $('text').style.width = (880 / k) + 'px'; }
   }
-  if (seg.scene === 'title') { $('title').querySelector('h1').innerHTML = rich(p.title || ''); $('title').querySelector('h2').innerHTML = rich(p.subtitle || ''); }
+  if (seg.scene === 'title') { $('title').querySelector('h1').innerHTML = rich(p.title || '').replace(/&lt;br&gt;/g, '<br>'); $('title').querySelector('h2').innerHTML = rich(p.subtitle || ''); }
   if (isDiag && p.textTop) $('caption').style.display = 'block';
   curSeg = i;
 }

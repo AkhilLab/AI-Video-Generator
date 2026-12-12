@@ -52,6 +52,7 @@ def load_seg_audio(audio_dir: Path, sid: str, idx: int):
     tmp = Path("/tmp") / f"_seg_{sid}.wav"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(cands[0]), "-ac", "1", "-ar", str(SR), str(tmp)], check=True)
     x, _ = sf.read(tmp, dtype="float32"); tmp.unlink(missing_ok=True)
+    if cands[0].with_suffix(".json").exists(): return x          # pre-aligned by align_audio.py: keep cut points exact
     env = np.abs(x); thr = 0.01 * (env.max() or 1)
     nz = np.where(env > thr)[0]
     if len(nz): x = x[max(0, nz[0] - int(0.05 * SR)): nz[-1] + int(0.15 * SR)]
@@ -105,7 +106,9 @@ def build(script: dict, engine, voice, speed, work: Path, audio_dir=None):
         if audio_dir:
             x = load_seg_audio(Path(audio_dir), seg["id"], si + 1)
             flat = [(ln, p) for ln in seg["lines"] for p in sentence_pieces(ln.get("hinglish") or ln["say"])]
-            b = time_pieces(x, [p for _, p in flat])
+            jf = next((p.with_suffix(".json") for p in Path(audio_dir).iterdir() if re.sub(r"^\d+[_-]", "", p.stem).lower() == seg["id"].lower() and p.with_suffix(".json").exists()), None)
+            b = json.loads(jf.read_text())["bounds"] if jf else time_pieces(x, [p for _, p in flat])
+            assert len(b) == len(flat) + 1, f"alignment file mismatch in {seg['id']}"
             for k, (ln, p) in enumerate(flat):
                 a, e = t + b[k], t + b[k + 1]
                 lines.append({"say": p, "start": a, "speechStart": a, "speechEnd": e, "end": e + 0.15,
